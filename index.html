@@ -4,217 +4,391 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sabahuddin Ahmed | Web Developer in Geylang, Singapore</title>
-<meta name="description" content="Websites for local businesses in Geylang and across Singapore. Fast, good-looking sites that help people nearby find you on Google and get in touch. Get a free website plan.">
+<meta name="description" content="Professional websites for local businesses in Geylang and across Singapore. Get found by more customers and look trusted online. WhatsApp +65 8542 5382 for a free quote.">
 <link rel="canonical" href="https://su-ahmed.github.io/">
 <meta property="og:title" content="Sabahuddin Ahmed | Web Developer in Geylang, Singapore">
-<meta property="og:description" content="Websites that bring local customers through your door. Get a free website plan.">
+<meta property="og:description" content="Websites that bring local customers through your door. WhatsApp for a free quote.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://su-ahmed.github.io/">
 <meta property="og:locale" content="en_SG">
-<meta name="theme-color" content="#282532">
+<meta name="theme-color" content="#010603">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=JetBrains+Mono:ital,wght@0,400..800;1,400&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 <!-- tells Google who this page is about and where, helps local and name searches -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sabahuddin Ahmed","jobTitle":"Web Developer","telephone":"+6585425382","url":"https://su-ahmed.github.io/","address":{"@type":"PostalAddress","addressLocality":"Geylang","addressCountry":"SG"},"knowsAbout":["Web design","Web development","Local SEO"],"sameAs":["https://www.instagram.com/su.ahmed_ethos/","https://www.facebook.com/share/1CfDUhLChN/","https://github.com/su-ahmed"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sabahuddin Ahmed","alternateName":"Su Ahmed","jobTitle":"Web Developer","telephone":"+6585425382","url":"https://su-ahmed.github.io/","address":{"@type":"PostalAddress","addressLocality":"Geylang","addressCountry":"SG"},"knowsAbout":["Web design","Web development","Local SEO"],"sameAs":["https://www.instagram.com/su.ahmed_ethos/","https://www.facebook.com/share/1CfDUhLChN/"]}</script>
 <script>document.documentElement.className='js'</script>
-<style>
-:root{--bg:#282532;--fg:#faf4e9;--gold:#e2c8a9;--muted:#d0c4c3;--line:rgba(250,244,233,.12);--card:rgba(40,37,50,.86);--ease:cubic-bezier(.2,.7,.2,1);--spring:cubic-bezier(.3,1.7,.45,1)}
+<style id="css">
+:root{--bg:#010603;--fg:#e2ffe9;--acc:#00ff41;--muted:#8fbf9b;--line:rgba(0,255,65,.14);--card:rgba(1,8,3,.86);
+  --ease:cubic-bezier(.2,.7,.2,1);--spring:cubic-bezier(.3,1.7,.45,1);
+  --display:'JetBrains Mono',ui-monospace,monospace;--body:'JetBrains Mono',ui-monospace,monospace;--tech:'Share Tech Mono',ui-monospace,monospace}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{background:var(--bg);color:var(--fg);font:400 17px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:hidden;overflow-x:clip}
+body{background:var(--bg);color:var(--fg);font:400 15.5px/1.75 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-x:clip}
 a{color:inherit}
-:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
-h1,h2,h3{font-family:Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.045em;line-height:.98}
-h1 em,h2 em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;letter-spacing:-.02em}
-h3{font-weight:700;letter-spacing:-.03em;line-height:1.15}
-em{color:var(--gold)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
 svg{display:block}
-/* fixed behind the whole page so the code runs to the bottom; the mask fades it out at the top and bottom edges */
-#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;-webkit-mask-image:linear-gradient(transparent,#000 15%,#000 85%,transparent);mask-image:linear-gradient(transparent,#000 15%,#000 85%,transparent)}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.05em;line-height:1}
+h1 em,h2 em{font-style:italic;font-weight:400;letter-spacing:-.05em;color:var(--acc)}
+h3{font-weight:700;letter-spacing:-.03em;line-height:1.1}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .skip{position:absolute;left:-9999px}
-.skip:focus{left:16px;top:16px;z-index:20;background:var(--gold);color:var(--bg);padding:10px 16px;border-radius:10px}
+.skip:focus{left:16px;top:16px;z-index:40;background:var(--acc);color:var(--bg);padding:10px 16px;border-radius:10px}
+
+/* backgrounds: typing code (fixed, faded at the edges) and the gold brush trail */
+#bg{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;z-index:-1;pointer-events:none;opacity:.6}
+#trail{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.75}
+/* fine film grain over everything for a printed, premium feel */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(120% 90% at 50% 40%,transparent 40%,rgba(0,0,0,.75))}
+body::after{content:"";position:fixed;inset:0;z-index:30;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px)}
+.progress{position:fixed;left:0;top:0;z-index:12;width:100%;height:2px;background:linear-gradient(90deg,var(--acc),#d4ffe0);transform-origin:left;transform:scaleX(0)}
 
 /* nav */
-nav{position:fixed;inset:0 0 auto;display:flex;align-items:center;gap:32px;padding:14px clamp(20px,5vw,64px);z-index:10;background:rgba(40,37,50,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-nav .logo{font-family:Fraunces,Georgia,serif;font-size:20px;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav{position:fixed;inset:0 0 auto;display:flex;align-items:center;gap:32px;padding:14px clamp(20px,5vw,64px);z-index:10;background:rgba(1,8,3,.78);-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid rgba(0,255,65,.06)}
+nav .logo{display:flex;align-items:center;gap:12px;font:600 19px/1 'Cinzel',Georgia,serif;letter-spacing:.1em;text-decoration:none;margin-right:auto;white-space:nowrap}
+/* logo: luxury serif; swaps between phrases like the headline */
+nav .logo .lr span{color:#d4f5dc}
+nav .logo .lr span+span{color:var(--acc);text-shadow:0 0 12px rgba(0,255,65,.6)}
+nav .logo i{width:9px;height:9px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px rgba(0,255,65,.18),0 0 14px var(--acc);animation:blink 1.2s steps(1) infinite}
+@keyframes blink{50%{opacity:.2}}
 nav ul{display:flex;gap:28px;list-style:none;padding:0}
-nav ul a{position:relative;text-decoration:none;color:var(--muted);font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:6px 0;transition:color .3s}
-nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+nav ul a{position:relative;text-decoration:none;color:var(--muted);font:400 14px var(--tech);letter-spacing:.08em;text-transform:uppercase;padding:6px 0;transition:color .3s}
+nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--acc);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
 nav ul a:hover{color:var(--fg)}
 nav ul a:hover::after{transform:scaleX(1);transform-origin:left}
-nav .btn{padding:11px 18px;font-size:12px}
+nav .btn{padding:11px 18px}
 
 /* layout + type */
-section,.hero{padding:clamp(96px,13vw,170px) clamp(20px,5vw,64px);max-width:1200px;margin:0 auto}
+section{padding:clamp(72px,9vw,124px) clamp(20px,5vw,64px);max-width:1240px;margin:0 auto}
 /* soft dark halo so text stays readable over the code */
-section,.hero{text-shadow:0 0 14px var(--bg),0 0 4px var(--bg)}
-.label{color:var(--gold);font-size:13px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:20px}
-section h2{font-size:clamp(38px,5.6vw,76px);max-width:16ch;margin-bottom:28px}
-.intro{color:var(--muted);max-width:640px;font-size:clamp(17px,1.5vw,19px)}
+section,.hero-copy{text-shadow:0 0 14px var(--bg),0 0 4px var(--bg)}
+.label{display:flex;align-items:center;color:var(--acc);font:400 14px var(--tech);letter-spacing:.24em;text-transform:uppercase;margin-bottom:22px}
+.label::before{content:"";height:1px;box-shadow:0 0 8px currentColor;width:0;background:currentColor;transition:width .9s var(--ease) .15s,margin .9s var(--ease) .15s}
+.label.in::before{width:36px;margin-right:14px}
+section h2{font-size:clamp(32px,4.7vw,66px);max-width:18ch;margin-bottom:28px}
+.intro{color:var(--muted);max-width:620px;font-size:clamp(17px,1.4vw,19px)}
+.o .w>span{color:var(--bg);-webkit-text-stroke:1.5px var(--fg);text-shadow:none}
 
 /* hero */
-.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:130px}
-.hero h1{font-size:clamp(42px,7vw,100px);max-width:13ch}
-/* stage-light glow over the top of the page */
-.hero{position:relative}
-.hero::before{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-1;pointer-events:none;background:radial-gradient(55% 60% at 30% -5%,rgba(226,200,169,.16),transparent 70%)}
-.lead{max-width:600px;margin-top:28px;color:var(--muted);font-size:clamp(17px,1.6vw,20px)}
+.hero{position:relative;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:56px;min-height:100svh;max-width:1320px;margin:0 auto;padding:130px clamp(20px,5vw,64px) 90px}
+.hero::before{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-1;pointer-events:none;background:radial-gradient(55% 60% at 25% -5%,rgba(0,255,65,.16),transparent 70%)}
+.hero::after{content:"";position:absolute;z-index:-1;pointer-events:none;width:58vw;height:58vw;max-width:820px;max-height:820px;right:-12vw;top:-8vw;border-radius:50%;background:radial-gradient(circle,rgba(0,200,90,.24),rgba(0,255,65,.08) 45%,transparent 70%);filter:blur(20px);animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(-20vw,16vw) scale(1.25)}}
+.hero h1{font-size:clamp(38px,5vw,78px)}
+.cur{display:inline-block;width:.5em;height:.78em;margin-left:.12em;vertical-align:baseline;background:var(--acc);box-shadow:0 0 18px var(--acc);animation:blink 1s steps(1) infinite}
+.lead{max-width:560px;margin-top:28px;color:var(--muted);font-size:clamp(17px,1.5vw,20px)}
 .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
-.socials{display:flex;gap:12px;list-style:none;padding:0;margin-top:36px}
-.hero .socials{align-items:center}
-.hero .socials span{color:var(--muted);font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-right:6px}
+.socials{display:flex;align-items:center;gap:12px;list-style:none;padding:0;margin-top:36px}
+.socials span{color:var(--muted);font:400 13px var(--tech);letter-spacing:.2em;text-transform:uppercase;margin-right:6px;white-space:nowrap}
 
-/* buttons: fill grows from where the pointer enters, arrow swaps, magnetic pull, squish + ripple on press */
-.btn{--x:50%;--y:50%;position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:17px 28px;border-radius:999px;border:1px solid var(--gold);background:var(--card);color:var(--gold);text-decoration:none;font:500 13px/1 Inter,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;overflow:hidden;isolation:isolate;cursor:pointer;-webkit-tap-highlight-color:transparent;text-shadow:none;
+/* hero visual: an example client website in a browser, a phone, and floating notes */
+.mock{position:relative;animation:bob 7s ease-in-out infinite;text-shadow:none}
+@keyframes bob{50%{translate:0 -14px}}
+.mock-win{border-radius:18px;background:#06100a;border:1px solid rgba(0,255,65,.14);overflow:hidden;box-shadow:0 60px 120px -40px rgba(0,0,0,.8),0 0 80px -20px rgba(0,255,65,.18);transform:perspective(1400px) rotateY(-12deg) rotateX(5deg);transition:transform .9s var(--ease)}
+.mock-bar{display:flex;align-items:center;gap:7px;padding:12px 14px;background:#0a1a10;border-bottom:1px solid var(--line)}
+.mock-bar i{width:10px;height:10px;border-radius:50%;background:#ff5f57}
+.mock-bar i+i{background:#febc2e}
+.mock-bar i+i+i{background:#28c840}
+.mock-bar span{margin-left:12px;flex:1;max-width:230px;padding:5px 12px;border-radius:8px;background:#04100a;color:#6fae80;font:600 11px var(--body)}
+.mock-site{background:linear-gradient(180deg,#f1f8f2,#dfeee2);color:#0d1a12;padding:18px 22px 24px}
+.mock-nav{display:flex;align-items:center;gap:14px;font:600 10.5px var(--body);color:#56685b}
+.mock-nav b{font:800 14px var(--display);letter-spacing:-.03em;color:#0d1a12;margin-right:auto}
+.mock-nav em{font-style:normal;background:#0d1a12;color:#f1f8f2;padding:6px 11px;border-radius:99px}
+.mock-hero{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin-top:22px;align-items:center}
+.mock-copy small{display:block;font:700 8.5px var(--body);letter-spacing:.2em;text-transform:uppercase;color:#0a8f3c;margin-bottom:8px}
+.mock-copy strong{display:block;font:800 clamp(17px,2vw,27px)/1 var(--display);letter-spacing:-.04em}
+.mock-copy p{font:500 10.5px/1.5 var(--body);color:#56685b;margin:10px 0 14px}
+.mock-btns{display:flex;gap:7px}
+.mock-btns span{font:700 9px var(--body);padding:7px 10px;border-radius:99px;border:1px solid #0d1a12;white-space:nowrap}
+.mock-btns span:first-child{background:#25d366;border-color:#25d366;color:#fff}
+.mock-img{position:relative;aspect-ratio:1/1.05;border-radius:14px;overflow:hidden;background:radial-gradient(circle at 30% 28%,#c8ffd6,transparent 45%),radial-gradient(circle at 78% 72%,#00b36b,transparent 52%),linear-gradient(140deg,#7dffa8,#0b6b3a)}
+.mock-img::after{content:"";position:absolute;width:52%;aspect-ratio:1;border-radius:50%;border:2px solid rgba(255,255,255,.55);left:24%;top:22%;animation:spin 14s linear infinite;border-right-color:transparent}
+.mock-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.mock-cards div{background:#fff;border-radius:10px;padding:10px;box-shadow:0 6px 14px -8px rgba(42,36,51,.3)}
+.mock-cards i{display:block;width:18px;height:18px;border-radius:6px;background:#cfead6;margin-bottom:8px}
+.mock-cards b{display:block;height:7px;width:70%;background:#0d1a12;border-radius:4px;opacity:.85}
+.mock-cards span{display:block;height:6px;width:90%;background:#cddbd0;border-radius:4px;margin-top:6px}
+.mock-phone{position:absolute;left:-38px;bottom:-40px;width:29%;min-width:118px;aspect-ratio:9/18.5;padding:7px;border-radius:24px;background:#06100a;border:1px solid rgba(0,255,65,.18);box-shadow:0 40px 70px -20px rgba(0,0,0,.8);transition:transform .9s var(--ease)}
+.mp{height:100%;display:flex;flex-direction:column;gap:7px;padding:16px 10px 10px;border-radius:17px;background:linear-gradient(180deg,#f1f8f2,#dfeee2)}
+.mp b{font:800 12px/1 var(--display);letter-spacing:-.03em;color:#0d1a12}
+.mp i{display:block;aspect-ratio:1.3;border-radius:9px;background:radial-gradient(circle at 30% 30%,#c8ffd6,transparent 50%),linear-gradient(140deg,#7dffa8,#0b6b3a)}
+.mp span{height:6px;border-radius:4px;background:#cddbd0}
+.mp span+span{width:70%}
+.mp em{margin-top:auto;padding:7px;border-radius:99px;background:#25d366;color:#fff;font:700 9px var(--body);font-style:normal;text-align:center}
+.badge{position:absolute;display:flex;align-items:center;gap:10px;padding:11px 15px 11px 11px;border-radius:16px;background:rgba(3,14,7,.9);border:1px solid rgba(0,255,65,.14);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 24px 40px -18px rgba(0,0,0,.7);font:700 12.5px/1.25 var(--body);white-space:nowrap;animation:bob 6s ease-in-out infinite;transition:transform .9s var(--ease)}
+.badge small{display:block;font-weight:500;font-size:11px;color:var(--muted)}
+.badge .ic{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--bg)}
+.badge .ic svg{width:16px;height:16px}
+.badge .ic.wa{background:#25d366;color:#fff}
+.b1{top:-26px;right:-18px;animation-delay:-1.5s}
+.b2{right:-30px;bottom:18%;animation-delay:-3.5s}
+.b3{left:-30px;top:20%;animation-delay:-5s}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* buttons: fill grows from where the pointer enters, text rolls, arrow swaps, magnetic pull, squish + ripple on press */
+.btn{--x:50%;--y:50%;position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:17px 28px;border-radius:999px;border:1px solid var(--acc);background:var(--card);color:var(--acc);text-decoration:none;font:400 15px/1 var(--tech);letter-spacing:.1em;text-transform:uppercase;overflow:hidden;isolation:isolate;cursor:pointer;-webkit-tap-highlight-color:transparent;text-shadow:none;box-shadow:0 0 18px -6px rgba(0,255,65,.5);
   transform:translate(var(--mx,0px),var(--my,0px)) scale(var(--s,1));transition:transform .6s var(--spring),color .35s,box-shadow .45s}
-.btn::before{content:"";position:absolute;left:var(--x);top:var(--y);width:260%;aspect-ratio:1;border-radius:50%;background:var(--gold);transform:translate(-50%,-50%) scale(0);transition:transform .6s var(--ease);z-index:-1}
-.btn:hover,.btn:focus-visible{color:var(--bg);box-shadow:0 14px 40px -12px rgba(226,200,169,.6)}
+.btn::before{content:"";position:absolute;left:var(--x);top:var(--y);width:260%;aspect-ratio:1;border-radius:50%;background:var(--acc);transform:translate(-50%,-50%) scale(0);transition:transform .6s var(--ease);z-index:-1}
+.btn:hover,.btn:focus-visible{color:var(--bg);box-shadow:0 14px 40px -12px rgba(0,255,65,.6)}
 .btn:hover::before,.btn:focus-visible::before{transform:translate(-50%,-50%) scale(1)}
-.btn.primary{background:var(--gold);color:var(--bg)}
+.btn.primary{background:var(--acc);color:var(--bg)}
 .btn.primary::before{background:var(--fg)}
 .btn:active{--s:.94;transition-duration:.15s}
-.btn .txt{display:block;transform:translate(calc(var(--mx,0px)*.3),calc(var(--my,0px)*.3));transition:transform .6s var(--spring)}
+.btn .txt{display:block;overflow:hidden;height:1.25em;line-height:1.25;transform:translate(calc(var(--mx,0px)*.3),calc(var(--my,0px)*.3));transition:transform .6s var(--spring)}
+.btn .txt>span{display:block;text-shadow:0 1.5em 0 currentColor;transition:transform .55s var(--ease)}
+.btn:hover .txt>span,.btn:focus-visible .txt>span{transform:translateY(-1.5em)}
 .arrow{position:relative;width:16px;height:16px;overflow:hidden;flex:none}
 .arrow svg{position:absolute;inset:0;transition:transform .45s var(--ease)}
 .arrow svg+svg{transform:translateX(-150%)}
 .btn:hover .arrow svg:first-child,.btn:focus-visible .arrow svg:first-child{transform:translateX(150%)}
 .btn:hover .arrow svg+svg,.btn:focus-visible .arrow svg+svg{transform:none;transition-delay:.08s}
-.ripple{position:absolute;width:24px;height:24px;border-radius:50%;background:rgba(250,244,233,.5);transform:translate(-50%,-50%) scale(0);animation:ripple .75s var(--ease) forwards;pointer-events:none;z-index:-1}
+.ripple{position:absolute;width:24px;height:24px;border-radius:50%;background:rgba(0,255,65,.5);transform:translate(-50%,-50%) scale(0);animation:ripple .75s var(--ease) forwards;pointer-events:none;z-index:-1}
 @keyframes ripple{to{transform:translate(-50%,-50%) scale(16);opacity:0}}
 .pop{animation:pop .6s var(--ease)}
-@keyframes pop{from{box-shadow:0 0 0 0 rgba(226,200,169,.7)}to{box-shadow:0 0 0 16px rgba(226,200,169,0)}}
+@keyframes pop{from{box-shadow:0 0 0 0 rgba(0,255,65,.7)}to{box-shadow:0 0 0 16px rgba(0,255,65,0)}}
 
 /* round social buttons: fill rises from below, icon hops */
 .icon{--x:50%;--y:100%;position:relative;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);overflow:hidden;isolation:isolate;-webkit-tap-highlight-color:transparent;
   transform:translate(var(--mx,0px),var(--my,0px)) scale(var(--s,1));transition:transform .6s var(--spring),color .3s,border-color .3s,box-shadow .45s}
-.icon::before{content:"";position:absolute;inset:0;background:var(--gold);transform:translateY(101%);transition:transform .45s var(--ease);z-index:-1}
-.icon:hover,.icon:focus-visible{color:var(--bg);border-color:var(--gold);box-shadow:0 12px 30px -10px rgba(226,200,169,.6)}
+.icon::before{content:"";position:absolute;inset:0;background:var(--acc);transform:translateY(101%);transition:transform .45s var(--ease);z-index:-1}
+.icon:hover,.icon:focus-visible{color:var(--bg);border-color:var(--acc);box-shadow:0 12px 30px -10px rgba(0,255,65,.6)}
 .icon:hover::before,.icon:focus-visible::before{transform:none}
 .icon:hover svg,.icon:focus-visible svg{animation:hop .6s var(--ease)}
 .icon:active{--s:.9;transition-duration:.15s}
 .icon svg{width:21px;height:21px}
 @keyframes hop{35%{transform:translateY(-5px) rotate(-10deg)}70%{transform:translateY(1px) rotate(5deg)}}
 
+/* moving tape of words; JS speeds it up with scroll and flips direction when you scroll up */
+.tape{background:var(--acc);color:var(--bg);transform:rotate(-2deg);margin:-10px -40px 0;padding:18px 0;overflow:hidden;box-shadow:0 20px 60px -20px rgba(0,255,65,.45)}
+.tape-track{display:flex;width:max-content;will-change:transform}
+.tape span{font:800 clamp(22px,2.8vw,38px)/1 var(--display);letter-spacing:-.05em;white-space:pre;padding-right:.3em}
+.tape b{font-style:italic;font-weight:400}
+
 /* problem */
 .pains{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:56px;list-style:none;padding:0}
 .pains li{border-top:1px solid var(--line);padding-top:24px}
-.pains h3{font-size:22px;margin-bottom:10px}
-.pains h3::before{content:"✕";display:inline-block;font:500 14px Inter,sans-serif;color:var(--gold);margin-right:12px;transform:translateY(-4px)}
-.pains p{color:var(--muted);font-size:15px}
+.pains h3{font-size:24px;margin-bottom:10px;display:flex;gap:12px;align-items:baseline}
+.pains h3::before{content:"✕";font:700 14px var(--body);color:var(--acc)}
+.pains p{color:var(--muted);font-size:15.5px}
+
+/* why a website: big rows that flood with gold on hover */
+.benefits{list-style:none;padding:0;margin-top:56px;border-top:1px solid var(--line)}
+.benefits li{position:relative;isolation:isolate;display:grid;grid-template-columns:130px 1fr 1.05fr;gap:32px;align-items:center;padding:36px 26px;border-bottom:1px solid var(--line)}
+.benefits li::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:6px;background:var(--acc);transform:scaleY(0);transform-origin:bottom;transition:transform .55s var(--ease)}
+.benefits li:hover::before{transform:none;transform-origin:top}
+.benefits li:hover{color:var(--bg);text-shadow:none}
+.benefits li:hover p{color:rgba(1,8,3,.8)}
+.benefits .bn{font:800 68px/1 var(--display);letter-spacing:-.05em;color:var(--bg);-webkit-text-stroke:1.2px var(--acc);text-shadow:none;transition:-webkit-text-stroke-color .4s}
+.benefits li:hover .bn{-webkit-text-stroke-color:var(--bg);color:var(--acc)}
+.benefits h3{font-size:clamp(26px,3vw,40px)}
+.benefits p{color:var(--muted);font-size:16px;transition:color .4s}
 
 /* cards with a light that follows the pointer */
 .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:56px}
-.card{--cx:50%;--cy:0%;position:relative;border:1px solid var(--line);border-radius:20px;padding:32px;background:radial-gradient(420px circle at var(--cx) var(--cy),rgba(226,200,169,.13),transparent 60%),var(--card);transition:border-color .4s,transform .6s var(--ease)}
-.card:hover{border-color:rgba(226,200,169,.45)}
+.card{--cx:50%;--cy:0%;position:relative;border:1px solid var(--line);border-radius:22px;padding:32px;background:radial-gradient(420px circle at var(--cx) var(--cy),rgba(0,255,65,.14),transparent 60%),var(--card);transition:border-color .4s,transform .6s var(--ease)}
+.card:hover{border-color:rgba(0,255,65,.45)}
 /* giant outlined numbers that fill in on hover */
-.card .num{display:block;font:800 76px/1 Inter,system-ui,sans-serif;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px rgba(226,200,169,.55);transition:color .45s var(--ease)}
-.card:hover .num{color:var(--gold)}
-.card h3{font-size:23px;margin:28px 0 10px}
-.card p{color:var(--muted);font-size:15px}
+.card .num{display:block;font:800 82px/1 var(--display);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px rgba(0,255,65,.55);text-shadow:none;transition:color .45s var(--ease)}
+.card:hover .num{color:var(--acc)}
+.card h3{font-size:24px;margin:28px 0 10px}
+.card p{color:var(--muted);font-size:15.5px}
+
+/* proof: statement that lights up word by word as you scroll */
+.scrub{font:500 clamp(20px,2.3vw,30px)/1.4 var(--body);color:var(--fg);max-width:32ch;letter-spacing:-.03em}
+.scrub .s{opacity:.16;transition:opacity .35s}
+.scrub .s.on{opacity:1}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px;list-style:none;padding:0}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:14px;font-weight:600;color:var(--muted);background:var(--card);text-shadow:none}
+.chips li::before{content:"✓";color:var(--acc);margin-right:10px}
 
 /* steps */
-.steps{display:grid;gap:40px;grid-template-columns:repeat(3,1fr);margin-top:64px;list-style:none;padding:0;position:relative}
-.steps::before{content:"";position:absolute;left:0;right:0;top:34px;height:1px;background:linear-gradient(90deg,var(--gold),rgba(226,200,169,.15));transform:scaleX(0);transform-origin:left;transition:transform 1.6s var(--ease) .3s}
-.in .steps::before{transform:none}
-.steps li{position:relative}
-.steps .n{display:grid;place-items:center;width:68px;height:68px;border-radius:50%;border:1px solid var(--gold);background:var(--bg);font:300 28px Fraunces,Georgia,serif;color:var(--gold);margin-bottom:28px}
-.steps h3{font-size:24px;margin-bottom:10px}
-.steps p{color:var(--muted);font-size:15px;max-width:32ch}
+.steps{position:relative;display:grid;gap:40px;grid-template-columns:repeat(3,1fr);margin-top:64px;list-style:none;padding:0}
+.steps::before{content:"";position:absolute;left:0;right:0;top:34px;height:1px;background:linear-gradient(90deg,var(--acc),rgba(0,255,65,.15));transform:scaleX(0);transform-origin:left;transition:transform 1.6s var(--ease) .3s}
+.steps:has(li.in)::before{transform:none}
+.steps .n{display:grid;place-items:center;width:68px;height:68px;border-radius:50%;border:1px solid var(--acc);background:var(--bg);font:700 24px var(--display);color:var(--acc);margin-bottom:28px;text-shadow:0 0 12px var(--acc)}
+.steps h3{font-size:25px;margin-bottom:10px}
+.steps p{color:var(--muted);font-size:15.5px;max-width:32ch}
 
-/* proof */
-.proof h2{max-width:18ch}
-.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px;list-style:none;padding:0}
-.chips li{border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:14px;color:var(--muted);background:var(--card)}
-.chips li::before{content:"✓";color:var(--gold);margin-right:10px}
+/* pricing: quote on WhatsApp, with a light running round the card's edge */
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+.price{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.price-copy .incl{margin-top:30px}
+.price-card{position:relative;padding:40px;border-radius:28px;background:linear-gradient(160deg,rgba(0,255,65,.16),rgba(1,8,3,.92) 55%);border:1px solid rgba(0,255,65,.28);box-shadow:0 40px 90px -40px rgba(0,255,65,.35);text-shadow:none}
+.price-card::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--a),transparent 0 65%,var(--acc) 82%,#d4ffe0 86%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:edge 5s linear infinite;pointer-events:none}
+@keyframes edge{to{--a:360deg}}
+.pc-top{font:400 14px var(--tech);letter-spacing:.24em;text-transform:uppercase;color:var(--acc)}
+.pc-big{font:800 clamp(26px,2.6vw,34px)/1 var(--display);letter-spacing:-.05em;margin:14px 0 6px}
+.pc-big em{font-weight:400;color:var(--acc)}
+.pc-sub{color:var(--muted);font-size:15px}
+.incl{list-style:none;padding:0;margin:26px 0 30px;display:grid;gap:12px}
+.incl li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px}
+.incl li::before{content:"✓";flex:none;display:grid;place-items:center;width:22px;height:22px;margin-top:1px;border-radius:50%;background:rgba(0,255,65,.16);color:var(--acc);font-size:12px;font-weight:700}
+.price-card .btn{width:100%}
+.pc-note{margin-top:16px;text-align:center;font-size:14px;color:var(--muted)}
+.pc-note a{color:var(--fg);font-weight:700;text-underline-offset:4px}
+/* enquiry builder: options are real radio/checkbox inputs styled as chips */
+.quote fieldset{border:0;padding:0;margin:0 0 20px;min-width:0}
+.quote legend{padding:0;margin-bottom:10px;font:400 13px var(--tech);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.quote legend small{font-size:12px;letter-spacing:.04em;text-transform:none;opacity:.75}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.opts input{position:absolute;opacity:0;width:1px;height:1px}
+.opts span{--x:50%;--y:50%;position:relative;display:inline-flex;align-items:center;padding:9px 15px;border:1px solid var(--line);border-radius:999px;background:rgba(0,0,0,.4);color:var(--fg);font-size:13.5px;text-shadow:none;overflow:hidden;isolation:isolate;user-select:none;
+  transition:color .3s,border-color .3s,box-shadow .45s,transform .55s var(--spring)}
+/* green floods in from the exact spot you tapped, and drains back out when unticked */
+.opts span::before{content:"";position:absolute;left:var(--x);top:var(--y);z-index:-1;width:260%;aspect-ratio:1;border-radius:50%;background:var(--acc);transform:translate(-50%,-50%) scale(0);transition:transform .6s var(--ease)}
+.opts input:checked+span::before{transform:translate(-50%,-50%) scale(1)}
+@media (hover:hover){.opts label:hover span{transform:translateY(-3px);border-color:rgba(0,255,65,.65);box-shadow:0 10px 22px -10px rgba(0,255,65,.8)}}
+.opts label:active span{transform:scale(.92);transition-duration:.12s}
+.opts input:checked+span{color:var(--bg);border-color:var(--acc);box-shadow:0 0 24px -4px var(--acc);animation:pick .65s var(--spring)}
+@keyframes pick{0%{transform:scale(.9)}40%{transform:scale(1.12)}100%{transform:none}}
+/* tick makes room for itself, then draws in */
+.opts svg{width:0;height:12px;margin-right:0;flex:none;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:14;stroke-dashoffset:14;transition:width .4s var(--spring),margin .4s var(--spring),stroke-dashoffset .35s var(--ease) .12s}
+.opts input:checked+span svg{width:12px;margin-right:7px;stroke-dashoffset:0}
+/* a ring pulses out from a newly picked option */
+.opts label::after{content:"";position:absolute;inset:0;border-radius:999px;border:2px solid var(--acc);opacity:0;pointer-events:none}
+.opts label:has(input:checked)::after{animation:ring2 .7s var(--ease)}
+@keyframes ring2{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(1.35,1.6)}}
+.opts input:focus-visible+span{outline:2px solid var(--acc);outline-offset:3px}
+/* progress: counter + glowing bar that fill as the enquiry is built */
+.quote .pc-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.qcount{color:var(--muted);letter-spacing:.1em}
+.qbar{height:2px;margin-bottom:24px;border-radius:2px;background:var(--line);overflow:hidden}
+.qbar i{display:block;height:100%;background:var(--acc);box-shadow:0 0 12px var(--acc);transform-origin:left;transform:scaleX(var(--p,0));transition:transform .7s var(--spring)}
+.qname{display:block;width:100%;margin:4px 0 22px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.45);color:var(--fg);font:400 16px var(--body);caret-color:var(--acc);transition:border-color .3s,box-shadow .45s,transform .45s var(--spring)}
+.qname::placeholder{color:var(--muted);opacity:.8}
+.qname:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px rgba(0,255,65,.18),0 12px 30px -14px var(--acc);transform:translateY(-2px)}
+.bit{position:fixed;z-index:50;pointer-events:none;font-family:var(--tech);line-height:1;color:var(--acc);text-shadow:0 0 6px var(--acc);translate:-50% -50%;animation:bit 900ms cubic-bezier(.15,.8,.3,1) forwards}
+@keyframes bit{from{transform:scale(1.5);opacity:1}to{transform:translate(var(--dx),var(--dy)) rotate(var(--r)) scale(.5);opacity:0}}
+/* call button in the menu, icons inside buttons */
+nav .call{width:44px;height:44px}
+nav .call svg,.btn .wi svg{width:17px;height:17px}
+.btn .wi{display:grid;flex:none}
+/* the top WhatsApp button hops and a light sweeps across it every few seconds */
+.nudge{animation:hop2 4.5s var(--ease) 1.5s infinite}
+.nudge::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.75) 50%,transparent 65%);transform:translateX(-130%);animation:sweep 4.5s ease 1.5s infinite}
+.nudge:hover,.nudge:hover::after,.nudge:focus-visible,.nudge:focus-visible::after{animation:none}
+@keyframes hop2{0%,72%,100%{translate:0 0}76%{translate:0 -9px}80%{translate:0 0}84%{translate:0 -4px}88%{translate:0 0}}
+@keyframes sweep{0%,70%{transform:translateX(-130%)}86%,100%{transform:translateX(130%)}}
 
 /* faq */
-.faq{max-width:880px;margin-top:48px}
+.faq{max-width:900px;margin-top:48px}
 details{border-top:1px solid var(--line)}
 details:last-child{border-bottom:1px solid var(--line)}
-summary{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 0;cursor:pointer;list-style:none;font:600 clamp(18px,2vw,22px)/1.35 Inter,system-ui,sans-serif;letter-spacing:-.01em;transition:color .3s}
+summary{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 0;cursor:pointer;list-style:none;font:700 clamp(16px,1.6vw,20px)/1.35 var(--display);letter-spacing:-.04em;transition:color .3s}
 summary::-webkit-details-marker{display:none}
-summary:hover{color:var(--gold)}
-summary i{position:relative;flex:none;width:30px;height:30px;border:1px solid var(--line);border-radius:50%;transition:transform .5s var(--spring),border-color .3s}
-summary i::before,summary i::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1px;background:var(--gold);transform:translate(-50%,-50%)}
+summary:hover{color:var(--acc)}
+summary i{position:relative;flex:none;width:32px;height:32px;border:1px solid var(--line);border-radius:50%;transition:transform .5s var(--spring),border-color .3s}
+summary i::before,summary i::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.5px;background:var(--acc);transform:translate(-50%,-50%)}
 summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .4s var(--ease)}
-details[open] summary i{transform:rotate(180deg);border-color:var(--gold)}
+details[open] summary i{transform:rotate(180deg);border-color:var(--acc)}
 details[open] summary i::after{transform:translate(-50%,-50%) rotate(0)}
-details p{color:var(--muted);padding:0 0 28px;max-width:62ch}
+details p{color:var(--muted);padding:0 0 28px;max-width:64ch}
+details p a{color:var(--fg);font-weight:700}
 details[open] p{animation:drop .5s var(--ease)}
 @keyframes drop{from{opacity:0;transform:translateY(-8px)}}
 
-/* final call */
-.cta{text-align:center}
-.cta h2{margin:0 auto 24px;max-width:17ch}
-.cta .intro{margin:0 auto}
-.cta .actions{justify-content:center;margin-top:44px}
-
 /* full-width gold band for the final push */
-.band{background:var(--gold);color:var(--bg)}
-.band section{text-shadow:none}
-.band .label{color:var(--bg);opacity:.65}
-.band h2 em{color:var(--bg)}
-.band .intro,.band .phone{color:rgba(40,37,50,.78)}
+.band{background:var(--acc);color:var(--bg)}
+.band section{text-shadow:none;text-align:center}
+.band .label{color:var(--bg);opacity:.65;justify-content:center}
+.band h2{margin:0 auto 24px;max-width:17ch}
+.band h2 em{display:inline-block;margin-top:.12em;padding:.06em .28em .1em;background:var(--bg);font-style:normal;transform:rotate(-2.5deg);box-shadow:0 18px 40px -14px rgba(0,0,0,.6);animation:jolt 3.2s var(--ease) infinite}
+.band .shine{font-weight:800;color:var(--acc);-webkit-text-fill-color:var(--acc);background:none;animation:none;filter:drop-shadow(0 0 12px rgba(0,255,65,.8))}
+@keyframes jolt{0%,86%,100%{transform:rotate(-2.5deg)}89%{transform:rotate(1.5deg) scale(1.08)}92%{transform:rotate(-3.5deg) scale(.98)}95%{transform:rotate(-2.5deg)}}
+.band .intro{color:rgba(1,8,3,.78);margin:0 auto}
+.band .actions{justify-content:center;margin-top:44px}
 .band :focus-visible{outline-color:var(--bg)}
 .band .btn{border-color:var(--bg);color:var(--bg);background:transparent}
 .band .btn::before{background:var(--bg)}
-.band .btn:hover,.band .btn:focus-visible{color:var(--gold);box-shadow:0 14px 40px -12px rgba(40,37,50,.6)}
-.band .btn.primary{background:var(--bg);color:var(--gold)}
+.band .btn:hover,.band .btn:focus-visible{color:var(--acc);box-shadow:0 14px 40px -12px rgba(1,8,3,.6)}
+.band .btn.primary{background:var(--bg);color:var(--acc)}
 .band .btn.primary::before{background:var(--fg)}
 .band .btn.primary:hover,.band .btn.primary:focus-visible{color:var(--bg)}
-.phone{margin-top:28px;font-size:15px}
-.phone a{font-weight:600;text-decoration-thickness:1px;text-underline-offset:4px}
+.phone{margin-top:28px;font-size:15px;color:rgba(1,8,3,.78)}
+.phone a{font-weight:700;text-underline-offset:4px}
+
+footer{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding:44px clamp(20px,5vw,64px);border-top:1px solid var(--line);background:var(--card);color:var(--muted);font-size:14px}
+footer strong{display:block;font:800 20px var(--display);letter-spacing:-.05em;color:var(--fg)}
+footer .socials{margin:0}
 
 /* floating WhatsApp button, shows once you scroll past the top */
-.wa-float{position:fixed;right:20px;bottom:20px;z-index:9;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;box-shadow:0 12px 30px -8px rgba(37,211,102,.6);transform:scale(0);transition:transform .55s var(--spring)}
-.wa-float.show{transform:none}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:9;display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 12px 30px -8px rgba(37,211,102,.6);transform:scale(0);transition:transform .55s var(--spring)}
+.wa-float.show{transform:none;animation:hop2 4.5s var(--ease) 3.5s infinite}
 .wa-float.show:hover{transform:scale(1.08)}
 .wa-float.show:active{transform:scale(.92)}
 .wa-float svg{width:30px;height:30px}
 .wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:ring 2.4s var(--ease) infinite}
 @keyframes ring{from{transform:scale(1);opacity:.7}to{transform:scale(1.6);opacity:0}}
 
-/* gold brush stroke that trails the cursor, behind the text */
-#trail{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.8}
+/* text floats into place whenever it scrolls into view, from below when scrolling down, from above when scrolling up */
+.js .fx{opacity:0;translate:0 70px;filter:blur(6px);transition:opacity .9s var(--ease) var(--d,0s),translate 1.1s var(--ease) var(--d,0s),filter .9s var(--ease) var(--d,0s)}
+.js .fx[data-from=top]{translate:0 -70px}
+.js .fx.in{opacity:1;translate:none;filter:none}
+.js :is(h1,h2).fx{translate:none;filter:none}
+.js .card.fx{transition:opacity .9s var(--ease) var(--d,0s),translate 1.1s var(--ease) var(--d,0s),filter .9s var(--ease) var(--d,0s),transform .6s var(--ease),border-color .4s}
+/* headline words rise out of a mask, one after another */
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .03em .14em;margin:0 -.03em -.14em}
+.w>span{display:inline-block;transform:translateY(112%) rotate(5deg);transform-origin:left bottom;transition:transform 1.1s var(--ease);transition-delay:calc(var(--i,0)*55ms + .05s)}
+[data-from=top] .w>span{transform:translateY(-112%) rotate(-5deg)}
+.fx.in .w>span{transform:none}
+/* gold accent words shimmer (a halo would paint over the clipped gradient, so none here) */
+.shine{filter:drop-shadow(0 0 14px rgba(0,255,65,.45));background:linear-gradient(100deg,#00c837 20%,#d4ffe0 38%,#00ff41 50%,#00a32c 70%,#00ff41 85%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+/* rotating phrase in the headline: all phrases share one slot, so nothing jumps */
+.rot{display:inline-grid;vertical-align:top;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
+.rot span{grid-area:1/1;white-space:nowrap;transform:translateY(105%);opacity:0;transition:transform .9s var(--ease),opacity .6s}
+.rot span.on{transform:none;opacity:1}
+.rot span.out{transform:translateY(-105%);opacity:0}
 
-footer{border-top:1px solid var(--line);padding:40px clamp(20px,5vw,64px);display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;color:var(--muted);font-size:14px;background:var(--card)}
-footer strong{display:block;font:300 22px Fraunces,Georgia,serif;color:var(--fg)}
-footer .socials{margin:0}
-
-/* scroll-in reveal, with a small stagger inside each block */
-.js .reveal>*{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-.js .reveal.in>*{opacity:1;transform:none}
-.js .reveal.in>:nth-child(2){transition-delay:.08s}
-.js .reveal.in>:nth-child(3){transition-delay:.16s}
-.js .reveal.in>:nth-child(4){transition-delay:.24s}
-.js .reveal.in>:nth-child(5){transition-delay:.32s}
-
+@media (max-width:1020px){
+  .hero{grid-template-columns:1fr;gap:72px;padding-top:120px}
+  .hero-visual{max-width:620px;margin:0 auto 30px;width:100%}
+  .price{grid-template-columns:1fr;gap:40px}
+}
 @media (max-width:820px){
   nav ul{display:none}
   .steps{grid-template-columns:1fr;gap:36px}
-  .steps::before{left:34px;right:auto;top:0;bottom:0;width:1px;height:auto;transform:scaleY(0);transform-origin:top;background:linear-gradient(var(--gold),rgba(226,200,169,.15))}
-  .in .steps::before{transform:none}
+  .steps::before{left:34px;right:auto;top:0;bottom:0;width:1px;height:auto;transform:scaleY(0);transform-origin:top;background:linear-gradient(var(--acc),rgba(0,255,65,.15))}
+  .steps:has(li.in)::before{transform:none}
   .steps li{display:grid;grid-template-columns:68px 1fr;column-gap:20px}
   .steps .n{grid-row:span 2;margin:0}
-  .steps h3{align-self:end;font-size:21px;margin:0 0 6px}
+  .steps h3{align-self:end;font-size:22px;margin:0 0 6px}
+  .benefits li{grid-template-columns:1fr;gap:8px;padding:22px 4px}
+  section{padding-top:60px;padding-bottom:60px}
+  .pains,.grid,.benefits,.steps,.faq{margin-top:34px}
+  section h2{margin-bottom:20px}
+  .benefits .bn{font-size:48px}
 }
 @media (max-width:600px){
   nav{gap:12px}
-  nav .logo{font-size:17px}
+  nav .logo{font-size:14px;letter-spacing:.06em;gap:9px}
+  nav .call{width:40px;height:40px}
+}
+@media (max-width:480px){
+  nav .nudge{width:44px;height:44px;padding:0}
+  nav .nudge .txt{display:none}
   nav .btn{padding:10px 14px;font-size:11px}
   .actions .btn{width:100%}
   .icon{width:46px;height:46px}
-  .hero .socials{gap:10px}
-  .hero .socials span{white-space:nowrap;margin-right:2px}
+  .socials{gap:10px}
+  .tape{margin:-6px -20px 0;padding:14px 0}
+  .label{font-size:11px;letter-spacing:.18em}
+  .price-card{padding:28px 22px}
+  .b1{right:-4px}.b2{right:-6px}.b3{left:-6px}
+  .mock-phone{left:-8px;bottom:-30px}
+  .badge{font-size:11px;padding:9px 12px 9px 9px}
+  .badge .ic{width:26px;height:26px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .js .reveal>*{opacity:1;transform:none;transition:none}
-  .btn,.icon,.btn .txt{transition:color .3s,box-shadow .3s}
-  .icon:hover svg,.pop,.ripple{animation:none}
-  .steps::before{transition:none}
-  .wa-float::after{animation:none}
+  .js .fx{opacity:1;translate:none;filter:none;transition:none}
+  .w>span,.rot span{transform:none;transition:none}
+  .rot span:not(.on){display:none}
+  .btn,.icon,.btn .txt,.btn .txt>span{transition:color .3s,box-shadow .3s}
+  .icon:hover svg,.pop,.ripple,.shine,.opts input:checked+span,.opts label:has(input:checked)::after,.nudge,.nudge::after,.wa-float.show,.band h2 em,.hero::after,.mock,.badge,.mock-img::after,.price-card::before,.wa-float::after{animation:none}
+  .steps::before,.label::before{transition:none}
+  .scrub .s{opacity:1}
 }
 </style>
 </head>
@@ -222,34 +396,58 @@ footer .socials{margin:0}
 <a class="skip" href="#main">Skip to content</a>
 <canvas id="bg" aria-hidden="true"></canvas>
 <canvas id="trail" aria-hidden="true"></canvas>
+<div class="progress" aria-hidden="true"></div>
 
 <nav aria-label="Main">
-  <a class="logo" href="#">Sabahuddin Ahmed</a>
-  <ul><li><a href="#services">Services</a></li><li><a href="#how">How it works</a></li><li><a href="#faq">FAQ</a></li></ul>
-  <a class="btn primary" href="https://wa.me/6585425382?text=Hi%20Sabahuddin%2C%20I%20saw%20your%20website.%20I%27d%20like%20a%20free%20website%20plan%20for%20my%20business." target="_blank" rel="noopener"><span class="txt">WhatsApp me</span></a>
+  <a class="logo" href="#" aria-label="Su Ahmed, back to top"><i aria-hidden="true"></i><span class="rot lr" aria-hidden="true"><span class="on">Su Ahmed</span><span>Web Developer</span><span>Geylang · SG</span></span></a>
+  <ul><li><a href="#why">Why a website</a></li><li><a href="#services">Services</a></li><li><a href="#pricing">Get a quote</a></li><li><a href="#faq">FAQ</a></li></ul>
+  <a class="icon call" href="tel:+6585425382" aria-label="Call +65 8542 5382"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
+  <a class="btn primary nudge" aria-label="WhatsApp me" href="https://wa.me/6585425382?text=Hi%20Sabahuddin%2C%20I%20saw%20your%20website%20and%20I%27d%20like%20a%20quote%20for%20a%20website%20for%20my%20business." target="_blank" rel="noopener"><span class="wi" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M7.62 18.79A8.5 8.5 0 1 0 4.64 15.75L3.5 20.5Z"/><path transform="translate(7 6.5) scale(.42)" fill="currentColor" stroke="none" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></span><span class="txt">WhatsApp me</span></a>
 </nav>
 
-<header class="hero reveal">
-  <p class="label">Web developer · Geylang, Singapore</p>
-  <h1>Websites that bring <em>local customers</em> through your door.</h1>
-  <p class="lead">I'm Sabahuddin Ahmed. I design and build fast, good-looking websites for businesses in Geylang and across Singapore, so people nearby find you on Google, trust you at first glance, and message you.</p>
-  <div class="actions">
-    <a class="btn primary" href="https://wa.me/6585425382?text=Hi%20Sabahuddin%2C%20I%20saw%20your%20website.%20I%27d%20like%20a%20free%20website%20plan%20for%20my%20business." target="_blank" rel="noopener"><span class="txt">Get a free website plan</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h11M9 4l4 4-4 4"/></svg><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></a>
-    <a class="btn" href="#how"><span class="txt">See how it works</span></a>
+<header class="hero">
+  <div class="hero-copy">
+    <p class="label">Web developer · Geylang, Singapore</p>
+    <h1>Websites that bring <span class="sr">local customers</span><em class="rot" aria-hidden="true"><span class="on">local customers</span><span>new regulars</span><span>more walk-ins</span></em> through your door.<span class="cur" aria-hidden="true"></span></h1>
+    <p class="lead">I'm Sabahuddin Ahmed. I design and build professional websites for businesses in Geylang and across Singapore, so more customers find you, trust you at first glance, and get in touch.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://wa.me/6585425382?text=Hi%20Sabahuddin%2C%20I%20saw%20your%20website%20and%20I%27d%20like%20a%20quote%20for%20a%20website%20for%20my%20business." target="_blank" rel="noopener"><span class="txt">Get a free quote</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h11M9 4l4 4-4 4"/></svg><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></a>
+      <a class="btn" href="tel:+6585425382"><span class="wi" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></span><span class="txt">Call me</span></a>
+    </div>
+    <ul class="socials">
+      <li><span>Find me on</span></li>
+      <li><a class="icon" href="https://wa.me/6585425382?text=Hi%20Sabahuddin%2C%20I%20saw%20your%20website%20and%20I%27d%20like%20a%20quote%20for%20a%20website%20for%20my%20business." target="_blank" rel="noopener" aria-label="WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M7.62 18.79A8.5 8.5 0 1 0 4.64 15.75L3.5 20.5Z"/><path transform="translate(7 6.5) scale(.42)" fill="currentColor" stroke="none" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a></li>
+      <li><a class="icon" href="https://www.instagram.com/su.ahmed_ethos/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+      <li><a class="icon" href="https://www.facebook.com/share/1CfDUhLChN/" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.2h2.8l.4-3.3h-3.2V8.4c0-.9.3-1.6 1.6-1.6h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.3h2.8V22h3.4z"/></svg></a></li>
+    </ul>
   </div>
-  <ul class="socials">
-    <li><span>Find me on</span></li>
-    <li><a class="icon" href="https://wa.me/6585425382?text=Hi%20Sabahuddin%2C%20I%20saw%20your%20website.%20I%27d%20like%20a%20free%20website%20plan%20for%20my%20business." target="_blank" rel="noopener" aria-label="WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M7.62 18.79A8.5 8.5 0 1 0 4.64 15.75L3.5 20.5Z"/><path transform="translate(7 6.5) scale(.42)" fill="currentColor" stroke="none" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a></li>
-    <li><a class="icon" href="https://www.instagram.com/su.ahmed_ethos/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></li>
-    <li><a class="icon" href="https://www.facebook.com/share/1CfDUhLChN/" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.2h2.8l.4-3.3h-3.2V8.4c0-.9.3-1.6 1.6-1.6h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.3h2.8V22h3.4z"/></svg></a></li>
-    <li><a class="icon" href="https://github.com/su-ahmed" target="_blank" rel="noopener" aria-label="GitHub (opens in a new tab)"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg></a></li>
-  </ul>
+  <div class="hero-visual">
+    <div class="mock" aria-hidden="true">
+      <div class="mock-win">
+        <div class="mock-bar"><i></i><i></i><i></i><span>yourbusiness.sg</span></div>
+        <div class="mock-site">
+          <div class="mock-nav"><b>Your Business</b><span>Menu</span><span>About</span><span>Visit</span><em>Book now</em></div>
+          <div class="mock-hero">
+            <div class="mock-copy"><small>Geylang, Singapore</small><strong>Loved by locals. Found by everyone.</strong><p>Fresh, fast and easy to find on any phone.</p><div class="mock-btns"><span>WhatsApp us</span><span>Directions</span></div></div>
+            <div class="mock-img"></div>
+          </div>
+          <div class="mock-cards"><div><i></i><b></b><span></span></div><div><i></i><b></b><span></span></div><div><i></i><b></b><span></span></div></div>
+        </div>
+      </div>
+      <div class="mock-phone"><div class="mp"><b>Your Business</b><i></i><span></span><span></span><em>WhatsApp us</em></div></div>
+      <div class="badge b1"><span class="ic wa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M7.62 18.79A8.5 8.5 0 1 0 4.64 15.75L3.5 20.5Z"/><path transform="translate(7 6.5) scale(.42)" fill="currentColor" stroke="none" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></span><div>New enquiry<small>via WhatsApp · just now</small></div></div>
+      <div class="badge b2"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2z"/></svg></span><div>Found on Google<small>by people nearby</small></div></div>
+      <div class="badge b3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span><div>Mobile ready<small>fast on every phone</small></div></div>
+    </div>
+  </div>
 </header>
 
 <main id="main">
-  <section class="reveal" aria-labelledby="problem-h">
+  <div class="tape" aria-hidden="true"><div class="tape-track"><span>Websites that <b>sell</b> ✦ More <b>customers</b> ✦ Instant <b>trust</b> ✦ Found on <b>Google</b> ✦ Fast on every <b>phone</b> ✦ WhatsApp <b>ready</b> ✦ Geylang · <b>Singapore</b> ✦ </span><span>Websites that <b>sell</b> ✦ More <b>customers</b> ✦ Instant <b>trust</b> ✦ Found on <b>Google</b> ✦ Fast on every <b>phone</b> ✦ WhatsApp <b>ready</b> ✦ Geylang · <b>Singapore</b> ✦ </span></div></div>
+
+  <section aria-labelledby="problem-h">
     <p class="label">The problem</p>
-    <h2 id="problem-h">Most customers decide before they ever <em>walk in.</em></h2>
+    <h2 id="problem-h">Most customers <span class="o">decide</span> before they ever <em>walk in.</em></h2>
     <p class="intro">They search on their phone, glance at what they find, and choose in seconds. If your business is hard to find, looks outdated or makes it hard to get in touch, they pick the shop down the road.</p>
     <ul class="pains">
       <li><h3>Hard to find</h3><p>People search "near me" and your business doesn't show up, so they never know you exist.</p></li>
@@ -258,31 +456,32 @@ footer .socials{margin:0}
     </ul>
   </section>
 
-  <section id="services" class="reveal" aria-labelledby="services-h">
+  <section id="why" aria-labelledby="why-h">
+    <p class="label">Why a website</p>
+    <h2 id="why-h">One great website can <span class="o">change</span> <em>your business.</em></h2>
+    <ol class="benefits">
+      <li><span class="bn">01</span><h3>More customers find you</h3><p>People search online before they visit. A good website puts your business in front of customers nearby who are already looking for what you offer.</p></li>
+      <li><span class="bn">02</span><h3>Instantly more trusted</h3><p>A professional website tells customers you're established and reliable before they ever meet you. It can be the deciding factor between you and a competitor.</p></li>
+      <li><span class="bn">03</span><h3>Open 24/7</h3><p>Your website shows your services, answers common questions and takes enquiries day and night, even while you sleep.</p></li>
+      <li><span class="bn">04</span><h3>Stand out from the rest</h3><p>A polished website sets you apart from competitors who only have a social media page, or nothing at all.</p></li>
+    </ol>
+  </section>
+
+  <section id="services" aria-labelledby="services-h">
     <p class="label">What you get</p>
     <h2 id="services-h">A website that works as hard as <em>you do.</em></h2>
     <div class="grid">
       <div class="card"><span class="num">01</span><h3>Built around your business</h3><p>Your photos, your story, your style. Not a template everyone else uses.</p></div>
       <div class="card"><span class="num">02</span><h3>Found by people nearby</h3><p>Set up so Google understands what you do and where you are, and can show you to people searching nearby.</p></div>
       <div class="card"><span class="num">03</span><h3>Fast on every phone</h3><p>Most of your customers will visit on a phone, so every page is built for that first.</p></div>
-      <div class="card"><span class="num">04</span><h3>One tap to reach you</h3><p>Clear buttons to call, message or get directions, right where customers look for them.</p></div>
+      <div class="card"><span class="num">04</span><h3>One tap to reach you</h3><p>Clear buttons to WhatsApp, call or get directions, right where customers look for them.</p></div>
     </div>
   </section>
 
-  <section id="how" class="reveal" aria-labelledby="how-h">
-    <p class="label">How it works</p>
-    <h2 id="how-h">Three simple steps. <em>No tech headaches.</em></h2>
-    <ol class="steps">
-      <li><span class="n">1</span><h3>WhatsApp me</h3><p>Tell me about your business and what you need. It takes two minutes and costs nothing.</p></li>
-      <li><span class="n">2</span><h3>Get your plan and price</h3><p>I'll reply with what your website needs and a clear, fixed price. No pressure to say yes.</p></li>
-      <li><span class="n">3</span><h3>I build, you approve</h3><p>You see your site before it goes live. We launch when you're happy with it.</p></li>
-    </ol>
-  </section>
-
-  <section class="proof reveal" aria-labelledby="proof-h">
+  <section aria-labelledby="proof-h">
     <p class="label">Proof</p>
-    <h2 id="proof-h">Most websites get looked at. Yours will bring in <em>customers.</em></h2>
-    <p class="intro">You're looking at my work. This website, from the design and the animation to the code running behind it, I built myself, from scratch. Your business gets the same care.</p>
+    <h2 id="proof-h">Most websites get <span class="o">looked at.</span> Yours will bring in <em>customers.</em></h2>
+    <p class="scrub">You're looking at my work. This website, from the design and the animations to every line of code, I built myself, from scratch. Your business gets the same care.</p>
     <ul class="chips">
       <li>Built from scratch</li>
       <li>Fast and lightweight</li>
@@ -291,26 +490,80 @@ footer .socials{margin:0}
     </ul>
   </section>
 
-  <section id="faq" class="reveal" aria-labelledby="faq-h">
+  <section id="how" aria-labelledby="how-h">
+    <p class="label">How it works</p>
+    <h2 id="how-h">Three simple steps. <em>No tech headaches.</em></h2>
+    <ol class="steps">
+      <li><span class="n">1</span><h3>WhatsApp me</h3><p>Tell me about your business and what you need. It takes two minutes and costs nothing.</p></li>
+      <li><span class="n">2</span><h3>Get your plan and quote</h3><p>I'll reply with what your website needs and a clear, fixed price. No pressure to say yes.</p></li>
+      <li><span class="n">3</span><h3>I build, you approve</h3><p>You see your site before it goes live. We launch when you're happy with it.</p></li>
+    </ol>
+  </section>
+
+  <section id="pricing" aria-labelledby="price-h">
+    <div class="price">
+      <div class="price-copy">
+        <p class="label">Pricing</p>
+        <h2 id="price-h">Clear pricing. <em>No surprises.</em></h2>
+        <p class="intro">Every business is different, so every website is quoted individually. Pick a few options, send them to me on WhatsApp, and I'll reply with a clear, fixed quote. No hidden fees, no obligation.</p>
+        <ul class="incl" aria-label="Every website includes">
+          <li>A custom design built around your business</li>
+          <li>Fast, mobile-friendly pages</li>
+          <li>Set-up for Google search</li>
+          <li>WhatsApp and call buttons</li>
+          <li>Your location and opening hours, easy to find</li>
+        </ul>
+      </div>
+      <form class="price-card quote" id="quote" aria-labelledby="q-h">
+        <p class="pc-top" id="q-h">Build your enquiry <span class="qcount" aria-hidden="true">0/4</span></p>
+        <div class="qbar" aria-hidden="true"><i></i></div>
+        <fieldset><legend>Your business</legend><div class="opts">
+          <label><input type="radio" name="biz" value="Restaurant or café"><span>Restaurant / café</span></label>
+          <label><input type="radio" name="biz" value="Shop or retail"><span>Shop / retail</span></label>
+          <label><input type="radio" name="biz" value="Salon or beauty"><span>Salon / beauty</span></label>
+          <label><input type="radio" name="biz" value="Clinic or health"><span>Clinic / health</span></label>
+          <label><input type="radio" name="biz" value="Services"><span>Services</span></label>
+          <label><input type="radio" name="biz" value="Other"><span>Other</span></label>
+        </div></fieldset>
+        <fieldset><legend>What you need <small>(pick any)</small></legend><div class="opts">
+          <label><input type="checkbox" name="need" value="a new website"><span>New website</span></label>
+          <label><input type="checkbox" name="need" value="a redesign of my website"><span>Redesign</span></label>
+          <label><input type="checkbox" name="need" value="to show up on Google"><span>Show up on Google</span></label>
+          <label><input type="checkbox" name="need" value="online booking"><span>Online booking</span></label>
+          <label><input type="checkbox" name="need" value="a menu or product catalogue"><span>Menu / catalogue</span></label>
+        </div></fieldset>
+        <fieldset><legend>When</legend><div class="opts">
+          <label><input type="radio" name="when" value="as soon as possible"><span>ASAP</span></label>
+          <label><input type="radio" name="when" value="within a month"><span>Within a month</span></label>
+          <label><input type="radio" name="when" value="just exploring"><span>Just exploring</span></label>
+        </div></fieldset>
+        <input class="qname" name="name" type="text" maxlength="60" autocomplete="organization" placeholder="Business name (optional)" aria-label="Business name (optional)">
+        <a class="btn primary" id="qsend" href="https://wa.me/6585425382?text=Hi%20Sabahuddin%2C%20I%20saw%20your%20website%20and%20I%27d%20like%20a%20quote%20for%20a%20website%20for%20my%20business." target="_blank" rel="noopener"><span class="wi" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M7.62 18.79A8.5 8.5 0 1 0 4.64 15.75L3.5 20.5Z"/><path transform="translate(7 6.5) scale(.42)" fill="currentColor" stroke="none" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></span><span class="txt">Send on WhatsApp</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h11M9 4l4 4-4 4"/></svg><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></a>
+        <p class="pc-note">No sign-up. WhatsApp opens with your message ready to send. Prefer to talk? <a href="tel:+6585425382">Call +65 8542 5382</a></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-h">
     <p class="label">Questions</p>
-    <h2 id="faq-h">Things people <em>ask me.</em></h2>
+    <h2 id="faq-h">Questions, <em>answered.</em></h2>
     <div class="faq">
-      <details><summary>How much does a website cost?<i aria-hidden="true"></i></summary><p>It depends on what your business needs. After a quick chat I'll give you a clear, fixed price before any work starts, so there are no surprises.</p></details>
-      <details><summary>How long does it take?<i aria-hidden="true"></i></summary><p>It depends on the size of the site and how quickly you can send me your photos and details. You'll get a timeline together with your price.</p></details>
+      <details><summary>How much does a website cost?<i aria-hidden="true"></i></summary><p>Every website is quoted individually, based on what your business needs. Send me a WhatsApp message at <a href="https://wa.me/6585425382?text=Hi%20Sabahuddin%2C%20I%20saw%20your%20website%20and%20I%27d%20like%20a%20quote%20for%20a%20website%20for%20my%20business." target="_blank" rel="noopener">+65 8542 5382</a> with a few details, and I'll reply with a clear, fixed quote. No hidden fees, no obligation.</p></details>
+      <details><summary>Do I need a website if I already have social media?<i aria-hidden="true"></i></summary><p>Social media is great for staying in touch, but a website is what shows up when people search on Google, and it's yours to own and control. It makes your business look established and gives customers one clear place to find everything.</p></details>
+      <details><summary>How long does it take?<i aria-hidden="true"></i></summary><p>It depends on the size of the site and how quickly you can send me your photos and details. You'll get a timeline together with your quote.</p></details>
       <details><summary>I'm not good with tech. Is that a problem?<i aria-hidden="true"></i></summary><p>Not at all. You tell me about your business; I handle the design, the building and getting it online.</p></details>
       <details><summary>Can I change things later?<i aria-hidden="true"></i></summary><p>Yes. Your website can grow with your business, whether that's new photos, new prices or new pages.</p></details>
-      <details><summary>How do I get started?<i aria-hidden="true"></i></summary><p>Send me a WhatsApp message at <a href="tel:+6585425382">+65 8542 5382</a> and tell me a little about your business. I'll take it from there.</p></details>
       <details><summary>Do you only work with businesses in Geylang?<i aria-hidden="true"></i></summary><p>I'm based in Geylang and work with businesses across Singapore.</p></details>
     </div>
   </section>
 
   <div class="band">
-  <section id="contact" class="cta reveal" aria-labelledby="cta-h">
+  <section id="contact" aria-labelledby="cta-h">
     <p class="label">Let's talk</p>
-    <h2 id="cta-h">Your customers are searching right now. Let's make sure they find <em>you.</em></h2>
-    <p class="intro">Send me a WhatsApp message about your business. It's free, and there's no pressure.</p>
+    <h2 id="cta-h">Your customers are searching right now. Let's make sure they find <em>YOU.</em></h2>
+    <p class="intro">Send me a WhatsApp message about your business and get your free quote. No pressure, no obligation.</p>
     <div class="actions">
-      <a class="btn primary" href="https://wa.me/6585425382?text=Hi%20Sabahuddin%2C%20I%20saw%20your%20website.%20I%27d%20like%20a%20free%20website%20plan%20for%20my%20business." target="_blank" rel="noopener"><span class="txt">Chat on WhatsApp</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h11M9 4l4 4-4 4"/></svg><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></a>
+      <a class="btn primary" href="https://wa.me/6585425382?text=Hi%20Sabahuddin%2C%20I%20saw%20your%20website%20and%20I%27d%20like%20a%20quote%20for%20a%20website%20for%20my%20business." target="_blank" rel="noopener"><span class="txt">Chat on WhatsApp</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h11M9 4l4 4-4 4"/></svg><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></a>
       <a class="btn" href="https://ig.me/m/su.ahmed_ethos" target="_blank" rel="noopener"><span class="txt">Message on Instagram</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h11M9 4l4 4-4 4"/></svg><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></a>
     </div>
     <p class="phone">Or save my number: <a href="tel:+6585425382">+65 8542 5382</a></p>
@@ -321,27 +574,90 @@ footer .socials{margin:0}
 <footer>
   <div><strong>Sabahuddin Ahmed</strong>Web developer in Geylang, Singapore · © <span id="y"></span></div>
   <ul class="socials" aria-label="Social links">
-    <li><a class="icon" href="https://wa.me/6585425382?text=Hi%20Sabahuddin%2C%20I%20saw%20your%20website.%20I%27d%20like%20a%20free%20website%20plan%20for%20my%20business." target="_blank" rel="noopener" aria-label="WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M7.62 18.79A8.5 8.5 0 1 0 4.64 15.75L3.5 20.5Z"/><path transform="translate(7 6.5) scale(.42)" fill="currentColor" stroke="none" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a></li>
+    <li><a class="icon" href="tel:+6585425382" aria-label="Call +65 8542 5382"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a></li>
+    <li><a class="icon" href="https://wa.me/6585425382?text=Hi%20Sabahuddin%2C%20I%20saw%20your%20website%20and%20I%27d%20like%20a%20quote%20for%20a%20website%20for%20my%20business." target="_blank" rel="noopener" aria-label="WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M7.62 18.79A8.5 8.5 0 1 0 4.64 15.75L3.5 20.5Z"/><path transform="translate(7 6.5) scale(.42)" fill="currentColor" stroke="none" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a></li>
     <li><a class="icon" href="https://www.instagram.com/su.ahmed_ethos/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></li>
     <li><a class="icon" href="https://www.facebook.com/share/1CfDUhLChN/" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.2h2.8l.4-3.3h-3.2V8.4c0-.9.3-1.6 1.6-1.6h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.3h2.8V22h3.4z"/></svg></a></li>
-    <li><a class="icon" href="https://github.com/su-ahmed" target="_blank" rel="noopener" aria-label="GitHub (opens in a new tab)"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg></a></li>
   </ul>
 </footer>
 
-<a class="wa-float" href="https://wa.me/6585425382?text=Hi%20Sabahuddin%2C%20I%20saw%20your%20website.%20I%27d%20like%20a%20free%20website%20plan%20for%20my%20business." target="_blank" rel="noopener" aria-label="Chat on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M7.62 18.79A8.5 8.5 0 1 0 4.64 15.75L3.5 20.5Z"/><path transform="translate(7 6.5) scale(.42)" fill="currentColor" stroke="none" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
+<a class="wa-float" href="https://wa.me/6585425382?text=Hi%20Sabahuddin%2C%20I%20saw%20your%20website%20and%20I%27d%20like%20a%20quote%20for%20a%20website%20for%20my%20business." target="_blank" rel="noopener" aria-label="Chat on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M7.62 18.79A8.5 8.5 0 1 0 4.64 15.75L3.5 20.5Z"/><path transform="translate(7 6.5) scale(.42)" fill="currentColor" stroke="none" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
 
-<script>
+<script id="app">
 document.getElementById('y').textContent=new Date().getFullYear();
 
 { // page interactions, in a block so names don't clash with the background script
   const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const $$=q=>[...document.querySelectorAll(q)];
 
-  // fade blocks in as they scroll into view
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  // split headings into words that rise in; gold words shimmer, outlined words stay outlined
+  const split=(node,cls)=>{[...node.childNodes].forEach(n=>{
+    if(n.nodeType===3){
+      const f=document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach(t=>{
+        if(!t)return;if(/^\s+$/.test(t)){f.append(' ');return}
+        const w=document.createElement('span'),i=document.createElement('span');w.className='w';i.textContent=t;if(cls)i.className=cls;w.append(i);f.append(w);
+      });n.replaceWith(f);
+    }else if(n.nodeType===1&&!n.matches('.rot,.sr'))split(n,n.nodeName==='EM'?'shine':cls);
+  })};
+  $$('h2').forEach(h=>h.setAttribute('aria-label',h.textContent.replace(/\s+/g,' ').trim()));
+  $$('h1,h2').forEach(h=>{split(h,'');h.querySelectorAll('.w>span').forEach((s,i)=>s.style.setProperty('--i',i))});
+  $$('.hero .rot span').forEach(s=>s.classList.add('shine'));
+  $$('.btn .txt').forEach(t=>{const s=document.createElement('span');s.textContent=t.textContent;t.replaceChildren(s)});
+
+  // everything floats into place as it enters the screen, and floats away as it leaves, in either scroll direction
+  $$('.hero-copy>*,.hero-visual,section>:not(.grid,.pains,.steps,.chips,.faq,.benefits,.price),.price-copy>*,.price-card,.card,.pains li,.steps li,.chips li,.faq details,.benefits li,footer>*').forEach(el=>el.classList.add('fx'));
+  $$('.hero-copy,.grid,.pains,.steps,.chips,.faq,.benefits').forEach(g=>[...g.children].forEach((c,i)=>c.style.setProperty('--d',i*90+'ms')));
+  const GLY='01<>/{}[]#$%&*+=?ABCDEFXZ';
+  const decode=el=>{ // same-width code font, so swapping characters never shifts the layout
+    if(calm)return;const fin=el.dataset.t||(el.dataset.t=el.textContent);let f=0;clearInterval(el._t);
+    el._t=setInterval(()=>{f++;el.textContent=[...fin].map((ch,i)=>i<f/2||ch===' '?ch:GLY[Math.random()*GLY.length|0]).join('');if(f/2>=fin.length)clearInterval(el._t)},32);
+  };
+  const ob=new IntersectionObserver(es=>es.forEach(e=>{
+    const el=e.target;
+    if(e.isIntersecting){el.classList.add('in');(el.matches('.label')?[el]:el.querySelectorAll('.w>.shine')).forEach(decode)}
+    else{el.classList.remove('in');el.dataset.from=e.boundingClientRect.top<0?'top':'bottom'} // remember which side it left by
+  }),{rootMargin:'-4% 0px -4% 0px'});
+  $$('.fx').forEach(el=>ob.observe(el));
+
+  // rotating phrase in the headline
+  const rot=$$('.hero .rot span');let ri=0;
+  if(!calm)setInterval(()=>{const a=rot[ri];ri=(ri+1)%rot.length;const b=rot[ri];a.classList.replace('on','out');b.classList.remove('out');b.classList.add('on');decode(b);setTimeout(()=>a.classList.remove('out'),900)},2600);
+
+  const lr=$$('.lr span');let li=0;
+  const lnext=()=>{const a=lr[li];li=(li+1)%lr.length;const b=lr[li];a.classList.replace('on','out');b.classList.remove('out');b.classList.add('on');decode(b);setTimeout(()=>a.classList.remove('out'),900);setTimeout(lnext,li?2200:4500)};
+  if(!calm)setTimeout(lnext,4500);
+
+  // tape keeps moving; scrolling speeds it up, scrolling up reverses it. Also drives the progress bar.
+  const track=document.querySelector('.tape-track'),bar=document.querySelector('.progress');let tx=0,dir=1,lastY=scrollY,boost=0;
+  const frame=()=>{
+    const dy=scrollY-lastY;lastY=scrollY;if(dy)dir=dy>0?1:-1;boost=boost*.92+Math.min(Math.abs(dy),80)*.08;
+    tx-=dir*(1.1+boost*.9);const half=track.scrollWidth/2;if(tx<=-half)tx+=half;if(tx>0)tx-=half;track.style.transform=`translateX(${tx}px)`;
+    const m=document.documentElement.scrollHeight-innerHeight;bar.style.transform=`scaleX(${m>0?scrollY/m:0})`;
+    requestAnimationFrame(frame);
+  };
+  if(calm)bar.remove();else requestAnimationFrame(frame);
+
+  // statement lights up word by word as it scrolls through the screen
+  $$('.scrub').forEach(el=>{
+    const words=el.textContent.trim().split(/\s+/);el.replaceChildren(...words.flatMap((t,i)=>{const s=document.createElement('span');s.className='s';s.textContent=t;return i?[' ',s]:[s]}));
+    const spans=[...el.querySelectorAll('.s')];
+    const lit=()=>{const r=el.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.35)));const n=Math.round(p*spans.length*1.15);spans.forEach((s,i)=>s.classList.toggle('on',i<n))};
+    if(!calm){addEventListener('scroll',lit,{passive:true});lit()}
+  });
+
+  // hero visual tilts toward the pointer; phone and notes drift the other way for depth
+  if(fine&&!calm){
+    const win=document.querySelector('.mock-win'),depth=$$('.mock-phone,.badge');
+    document.querySelector('.hero').addEventListener('pointermove',e=>{
+      const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;
+      win.style.transform=`perspective(1400px) rotateY(${-12+x*16}deg) rotateX(${5-y*10}deg)`;
+      depth.forEach((d,i)=>d.style.transform=`translate(${-x*(14+i*8)}px,${-y*(14+i*8)}px)`);
+    });
+  }
 
   // buttons: fill starts where the pointer enters, magnetic pull toward the cursor, ripple + glow + tiny buzz on press
-  document.querySelectorAll('.btn,.icon').forEach(b=>{
+  $$('.btn,.icon').forEach(b=>{
     const at=e=>{const r=b.getBoundingClientRect();b.style.setProperty('--x',e.clientX-r.left+'px');b.style.setProperty('--y',e.clientY-r.top+'px');return r};
     b.addEventListener('pointerenter',at);
     b.addEventListener('pointerleave',e=>{at(e);b.style.removeProperty('--mx');b.style.removeProperty('--my')});
@@ -355,26 +671,72 @@ document.getElementById('y').textContent=new Date().getFullYear();
     });
   });
 
-  // WhatsApp button appears once the top section is out of view
-  const wa=document.querySelector('.wa-float');
-  new IntersectionObserver(([e])=>wa.classList.toggle('show',!e.isIntersecting)).observe(document.querySelector('.hero'));
+  const q=document.getElementById('quote'),qs=document.getElementById('qsend');
+  const qmsg=()=>{
+    const f=new FormData(q),need=f.getAll('need'),name=String(f.get('name')||'').trim(),L=["Hi Sabahuddin, I'd like a quote for a website."];
+    if(name)L.push('Business name: '+name);
+    if(f.get('biz'))L.push('Type of business: '+f.get('biz'));
+    if(need.length)L.push('I need: '+need.join(', '));
+    if(f.get('when'))L.push('Timeline: '+f.get('when'));
+    return L.join('\n');
+  };
+  const qc=q.querySelector('.qcount'),qb=q.querySelector('.qbar');let qdone=-1,qready=false,qpt=null;
+  const qupd=init=>{
+    qs.href='https://wa.me/6585425382?text='+encodeURIComponent(qmsg());
+    const f=new FormData(q),core=[f.get('biz'),f.getAll('need').length,f.get('when')],n=[...core,String(f.get('name')||'').trim()].filter(Boolean).length;
+    if(n!==qdone){qdone=n;qb.style.setProperty('--p',n/4);qc.dataset.t=n+'/4';if(init===true)qc.textContent=qc.dataset.t;else decode(qc)}
+    const ready=core.every(Boolean); // business, need and timeline picked: the send button bursts and starts hopping
+    if(ready&&!qready&&init!==true){const r=qs.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,30)}
+    qready=ready;qs.classList.toggle('nudge',ready);
+  };
+  q.addEventListener('change',qupd);q.addEventListener('input',qupd);
+  // option chips: fill starts where you tap, a few code sparks fly, small buzz on phones
+  $$('.opts span').forEach(sp=>sp.insertAdjacentHTML('afterbegin','<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5l2.6 2.6L10 3.5"/></svg>'));
+  q.addEventListener('pointerdown',e=>{const sp=e.target.closest('.opts label')?.querySelector('span');if(!sp)return;const r=sp.getBoundingClientRect();
+    sp.style.setProperty('--x',e.clientX-r.left+'px');sp.style.setProperty('--y',e.clientY-r.top+'px');qpt=[e.clientX,e.clientY,e.pointerType,performance.now()]});
+  q.addEventListener('change',e=>{const i=e.target;if(!i.matches('.opts input')||!i.checked)return;
+    const sp=i.nextElementSibling,r=sp.getBoundingClientRect(),tap=qpt&&performance.now()-qpt[3]<800;
+    if(!tap){sp.style.setProperty('--x','50%');sp.style.setProperty('--y','50%')} // keyboard: fill from the middle
+    burst(tap?qpt[0]:r.left+r.width/2,tap?qpt[1]:r.top+r.height/2,12,.45);
+    if(tap&&qpt[2]==='touch'&&navigator.vibrate)navigator.vibrate(10);qpt=null;
+  });
+  q.addEventListener('submit',e=>{e.preventDefault();qupd();qs.click()}); // Enter in the name box sends too
+  qupd(true);
 
-  // gold brush stroke trailing the cursor: newest part thickest, tail thins out over half a second
+  // pressing any WhatsApp button bursts it into tiny code characters
+  const BITS='01';
+  const burst=(x,y,count=55,k=1)=>{if(calm)return;for(let n=0;n<count;n++){
+    const b=document.createElement('span'),a=Math.random()*6.283,d=(35+Math.random()*120)*k;b.className='bit';b.textContent=BITS[Math.random()*BITS.length|0];
+    b.style.cssText=`left:${x}px;top:${y}px;--dx:${Math.cos(a)*d}px;--dy:${Math.sin(a)*d+25}px;--r:${(Math.random()-.5)*540}deg;font-size:${9+Math.random()*8}px;color:${Math.random()<.35?'#e2ffe9':'#00ff41'};animation-duration:${550+Math.random()*550}ms`;
+    document.body.append(b);setTimeout(()=>b.remove(),1200);
+  }};
+  $$('a[href^="https://wa.me"]').forEach(a=>{
+    a.addEventListener('pointerdown',e=>burst(e.clientX,e.clientY));
+    a.addEventListener('click',e=>{if(!e.detail){const r=a.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2)}}); // keyboard
+  });
+
+  // WhatsApp button appears once the top section is out of view
+  const wa=document.querySelector('.wa-float'),hide=new Set();
+  const wo=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?hide.add(e.target):hide.delete(e.target));wa.classList.toggle('show',!hide.size)});
+  $$('.hero,#qsend,.band,footer').forEach(el=>wo.observe(el)); // hidden where a WhatsApp button is already on screen
+
+
+  // gold brush stroke trailing the cursor: newest part thickest, tail thins out
   if(fine&&!calm){
-    const tc=document.getElementById('trail'),tx=tc.getContext('2d'),pts=[];let on=false;
-    const fit=()=>{const d=Math.min(devicePixelRatio,2);tc.width=innerWidth*d;tc.height=innerHeight*d;tx.setTransform(d,0,0,d,0,0);tx.lineCap=tx.lineJoin='round';tx.strokeStyle='#e2c8a9'};
+    const tc=document.getElementById('trail'),tx2=tc.getContext('2d'),pts=[];let on=false;
+    const fit=()=>{const d=Math.min(devicePixelRatio,2);tc.width=innerWidth*d;tc.height=innerHeight*d;tx2.setTransform(d,0,0,d,0,0);tx2.lineCap=tx2.lineJoin='round';tx2.strokeStyle='#00ff41';tx2.shadowColor='#00ff41';tx2.shadowBlur=12};
     fit();addEventListener('resize',fit);
     addEventListener('pointermove',e=>{pts.push([e.clientX,e.clientY,performance.now()]);if(!on){on=true;requestAnimationFrame(paint)}});
     function paint(now){
-      while(pts.length&&now-pts[0][2]>500)pts.shift();
-      tx.clearRect(0,0,innerWidth,innerHeight);
-      for(let i=1;i<pts.length;i++){const k=1-(now-pts[i][2])/500;tx.lineWidth=2+22*k;tx.beginPath();tx.moveTo(pts[i-1][0],pts[i-1][1]);tx.lineTo(pts[i][0],pts[i][1]);tx.stroke()}
-      if(pts.length)requestAnimationFrame(paint);else{on=false;tx.clearRect(0,0,innerWidth,innerHeight)}
+      while(pts.length&&now-pts[0][2]>450)pts.shift();
+      tx2.clearRect(0,0,innerWidth,innerHeight);
+      for(let i=1;i<pts.length;i++){const k=1-(now-pts[i][2])/450;tx2.lineWidth=1.5+16*k;tx2.beginPath();tx2.moveTo(pts[i-1][0],pts[i-1][1]);tx2.lineTo(pts[i][0],pts[i][1]);tx2.stroke()}
+      if(pts.length)requestAnimationFrame(paint);else{on=false;tx2.clearRect(0,0,innerWidth,innerHeight)}
     }
   }
 
   // cards tilt toward the pointer and a soft light follows it
-  if(fine&&!calm)document.querySelectorAll('.card').forEach(el=>{
+  if(fine&&!calm)$$('.card').forEach(el=>{
     el.addEventListener('pointermove',e=>{
       const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
       el.style.setProperty('--cx',x*100+'%');el.style.setProperty('--cy',y*100+'%');
@@ -384,53 +746,51 @@ document.getElementById('y').textContent=new Date().getFullYear();
   });
 }
 
-// Background: this page's own source code, typed out line by line as you scroll.
-// Scrolling down types more, scrolling up un-types it, and it creeps forward slowly on its own.
+// Background: endless falling code. Runs fast on its own and speeds up while you scroll.
 const c=document.getElementById('bg'),g=c.getContext('2d');
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const STR='#e2c8a9',TAG='#a99bc0',KEY='#faf4e9',TXT='#8f8597';
-const RE=/("[^"]*"|'[^']*'|<\/?[\w-]+|\/?>|\b(?:const|let|function|return|for|if|new|of)\b)/; // pieces to colour
-const code=document.documentElement.outerHTML.split('\n').map(s=>{
-  let x=0;
-  const t=s.split(RE).map((p,i)=>{const r=[p,x,i%2?(/^["']/.test(p)?STR:/[<>]/.test(p)?TAG:KEY):TXT];x+=p.length;return r}).filter(r=>r[0]);
-  return{s,n:s.length,t};
-});
-let w,h,fs,lh,cw,ys=scrollY;
+const GL='01';
+const pick=()=>GL[Math.random()*GL.length|0];
+let w=0,h=0,fs,cols=[],last=0,boost=0,py=scrollY,mx=-1e4,my=-1e4,ox=0,oy=0;
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=e.clientX;my=e.clientY}});
+document.documentElement.addEventListener('mouseleave',()=>{mx=my=-1e4});
+const speed=()=>.45+Math.random()*.65; // rows per frame
 function size(){
   const d=Math.min(devicePixelRatio,2);w=c.clientWidth;h=c.clientHeight;c.width=w*d;c.height=h*d;g.setTransform(d,0,0,d,0,0);
-  fs=w<700?11:13;lh=Math.round(fs*1.7);g.font=fs+'px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace';g.textBaseline='top';cw=g.measureText('M').width;
-  if(still)draw(0);
+  fs=w<700?14:16;g.font=fs+'px "Share Tech Mono",ui-monospace,monospace';g.textBaseline='top';g.textAlign='center';
+  cols=Array.from({length:Math.ceil(w/fs)},(_,i)=>cols[i]||{y:Math.random()*h/fs*2-h/fs,v:speed(),ch:pick()});
+  g.fillStyle='#010603';g.fillRect(0,0,w,h);
+  if(still)cols.forEach((k,i)=>{for(let r=0;r*fs<h;r++)if(Math.random()<.2){g.fillStyle=`rgba(0,255,65,${Math.random()*.6})`;g.fillText(pick(),i*fs+fs/2,r*fs)}}); // one still frame
 }
-addEventListener('resize',size);
-if(still)addEventListener('scroll',()=>draw(0),{passive:true});
-
-function draw(t){
-  ys=still?scrollY:ys+(scrollY-ys)*.08; // eased so the code glides instead of jumping
-  const off=ys*.5+(still?0:t*.012),first=Math.floor(off/lh),shift=off%lh,act=h*.82; // act: height where typing happens, low so it stays clear of the main text
-  const cols=w>=1100?2:1,colW=w/cols,gut=cw*5,fade=1-Math.min(ys/innerHeight,1)*(w<700?.5:.3); // softer behind text below the top
-  g.clearRect(0,0,w,h);
-  for(let k=0;k<cols;k++){
-    const x0=k*colW+16;
-    g.save();g.beginPath();g.rect(k*colW,0,colW-24,h);g.clip();
-    for(let r=-1;r*lh<h+lh;r++){
-      const i=((first+r+k*71)%code.length+code.length)%code.length,L=code[i],y=r*lh-shift+(k?lh/2:0);
-      const typed=Math.min(1,Math.max(0,(act+lh-y)/lh)),n=Math.floor(L.n*typed);
-      g.globalAlpha=.12*fade;g.fillStyle=TXT;g.fillText(String(i+1).padStart(3),x0,y); // line number
-      if(typed<1){g.globalAlpha=.05*fade;g.fillText(L.s,x0+gut,y)} // faint preview of code not typed yet
-      if(!n)continue;
-      g.globalAlpha=(typed<1?.55:.16+.3*Math.max(0,1-(act-y)/(lh*8)))*fade; // just-typed lines glow, then settle
-      for(const[p,x,col]of L.t){
-        if(x>=n||x*cw>colW)break;
-        g.fillStyle=col;g.fillText(x+p.length>n?p.slice(0,n-x):p,x0+gut+x*cw,y);
-      }
-      if(typed<1&&(still||t%1060<530)){g.fillStyle=STR;g.fillRect(x0+gut+n*cw,y,cw*.6,fs)} // blinking cursor
+// canvas is 100lvh tall, so a phone's address bar showing/hiding doesn't reset the rain
+addEventListener('resize',()=>{if(c.clientWidth!==w||c.clientHeight!==h)size()});
+function frame(t){
+  const dt=last?Math.min((t-last)/16.7,3):1;last=t; // same speed at 60Hz and 120Hz screens
+  const dy=Math.abs(scrollY-py);py=scrollY;boost=boost*.9+Math.min(dy,150)*.025;
+  // the whole rain leans away from the cursor (or sways slowly on its own on phones) and eases back
+  const has=mx>-1e3;
+  ox+=((has?mx/w-.5:Math.sin(t/3200)*.35)-ox)*.04*dt;oy+=((has?my/h-.5:Math.cos(t/4100)*.2)-oy)*.04*dt;
+  c.style.transform=`translate3d(${-ox*44}px,${-oy*30}px,0) scale(1.07)`;
+  const cx=(mx+ox*44-w/2)/1.07+w/2,cy=(my+oy*30-h/2)/1.07+h/2,R=150; // cursor in the canvas's own coordinates
+  g.fillStyle=`rgba(1,6,3,${Math.min(.09*dt,.4)})`;g.fillRect(0,0,w,h); // fades old characters into trails
+  for(let i=0;i<cols.length;i++){
+    const k=cols[i],x=i*fs+fs/2,r0=Math.floor(k.y),dx=has?Math.abs(x-cx):1e4,near=dx<R?1-dx/R:0;
+    k.y+=k.v*(1+boost+near*1.6)*dt; // columns near the cursor rush faster
+    for(let r=r0;r<Math.floor(k.y);r++){
+      const lit=near&&Math.abs(r*fs-cy)<R;
+      if(r>=0&&r*fs<h){g.fillStyle=lit?'#b6ffc8':'#00ff41';g.fillText(k.ch,x,r*fs)} // old head turns green
+      k.ch=pick();
+      if(r+1>=0&&(r+1)*fs<h){g.fillStyle=lit?'#fff':'#d4ffe0';g.fillText(k.ch,x,(r+1)*fs)} // new bright head
     }
-    g.restore();
+    if(k.y*fs>h&&Math.random()<.04*dt){k.y=-Math.random()*25;k.v=speed()}
   }
-  g.globalAlpha=1;
-  if(!still)requestAnimationFrame(draw);
+  if(has)for(let n=0;n<5;n++){ // glowing code flickers in a halo around the cursor
+    const a=Math.random()*6.283,d=Math.sqrt(Math.random())*R*.8;
+    g.fillStyle=`rgba(190,255,210,${.4+Math.random()*.6})`;g.fillText(pick(),Math.floor((cx+Math.cos(a)*d)/fs)*fs+fs/2,Math.floor((cy+Math.sin(a)*d)/fs)*fs);
+  }
+  requestAnimationFrame(frame);
 }
-size();if(!still)requestAnimationFrame(draw);
+size();if(!still)requestAnimationFrame(frame);
 </script>
 </body>
 </html>
