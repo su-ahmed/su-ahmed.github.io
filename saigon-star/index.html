@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saigon-Star · The Nails and Beauty Spa · Yishun, Singapore</title>
+<meta name="description" content="Saigon-Star nails and beauty spa in Yishun, Singapore. Manicure, pedicure, gel and nail art. Open daily 10am to 9pm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#2b1d1f; --muted:#6e5a5c; --bg:#fbf6f3; --card:#fff; --accent:#b3475f; --accent-dark:#8e3348; --line:#ecdfda; }
+  * { box-sizing:border-box; margin:0; }
+  body { font-family:Inter,system-ui,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  h1,h2,h3 { font-family:Fraunces,Georgia,serif; font-weight:600; line-height:1.15; }
+  a { color:inherit; }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+  header { position:sticky; top:0; background:rgba(251,246,243,.92); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); z-index:10; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:64px; }
+  .logo { font-family:Fraunces,serif; font-size:1.3rem; font-weight:600; text-decoration:none; }
+  .logo span { color:var(--accent); }
+  nav a { text-decoration:none; margin-left:22px; font-size:.95rem; color:var(--muted); }
+  nav a:hover { color:var(--accent); }
+  .btn { display:inline-block; padding:13px 24px; border-radius:999px; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; }
+  .btn:hover { background:var(--accent-dark); }
+  .btn.ghost { background:transparent; color:var(--accent); border:1.5px solid var(--accent); }
+  .btn.ghost:hover { background:var(--accent); color:#fff; }
+  .hero { padding:96px 0 80px; text-align:center; background:radial-gradient(ellipse at top, #f6e1e3 0%, var(--bg) 65%); }
+  .hero p.kicker { text-transform:uppercase; letter-spacing:.14em; font-size:.8rem; color:var(--accent); font-weight:600; }
+  .hero h1 { font-size:clamp(2.4rem,6vw,4rem); margin:14px 0 18px; }
+  .hero p.lead { max-width:560px; margin:0 auto 32px; color:var(--muted); font-size:1.1rem; }
+  .hero .actions { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  section { padding:72px 0; }
+  section h2 { font-size:2rem; margin-bottom:10px; }
+  section .sub { color:var(--muted); margin-bottom:36px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:26px; }
+  .card h3 { font-size:1.2rem; margin-bottom:6px; }
+  .card p { color:var(--muted); font-size:.95rem; }
+  .info { background:var(--card); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .info .grid { grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); }
+  .info dt { font-weight:600; font-size:.8rem; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin-top:18px; }
+  .info dd { margin:4px 0 0; }
+  iframe { width:100%; height:320px; border:0; border-radius:16px; }
+  footer { padding:36px 0; text-align:center; color:var(--muted); font-size:.9rem; }
+  @media (max-width:640px) { nav a:not(.cta) { display:none; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#">Saigon<span>-</span>Star</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#visit">Visit</a>
+      <a class="cta" href="tel:+6585247664">Call 8524 7664</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">The Nails and Beauty Spa · Yishun</p>
+      <h1>Beautiful nails,<br>right in your neighbourhood</h1>
+      <p class="lead">Manicures, pedicures, gel and nail art at our cosy Yishun salon. Walk in or call ahead to book your slot.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+6585247664">Call to book</a>
+        <a class="btn ghost" href="https://www.facebook.com/saigonstarss/" target="_blank" rel="noopener">See our work on Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>Our services</h2>
+      <p class="sub">Ask us for current prices and promotions when you call or visit.</p>
+      <div class="grid">
+        <div class="card"><h3>Manicure</h3><p>Shaping, cuticle care and polish for clean, neat hands.</p></div>
+        <div class="card"><h3>Pedicure</h3><p>Soak, scrub and polish to leave your feet soft and fresh.</p></div>
+        <div class="card"><h3>Gel nails</h3><p>Long-lasting, glossy gel colour on hands or feet.</p></div>
+        <div class="card"><h3>Nail art</h3><p>From simple accents to full designs. Bring a picture of what you like.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="info">
+    <div class="wrap">
+      <h2>Visit us</h2>
+      <p class="sub">About a 14-minute walk from Yishun MRT, or 2 bus stops on service 804.</p>
+      <div class="grid">
+        <dl>
+          <dt>Address</dt>
+          <dd>Blk 291 Yishun Street 22, #01-353<br>Singapore 760291</dd>
+          <dt>Opening hours</dt>
+          <dd>Daily, 10am to 9pm</dd>
+          <dt>Phone</dt>
+          <dd><a href="tel:+6585247664">8524 7664</a></dd>
+          <dt>Facebook</dt>
+          <dd><a href="https://www.facebook.com/saigonstarss/" target="_blank" rel="noopener">facebook.com/saigonstarss</a></dd>
+        </dl>
+        <iframe title="Map to Saigon-Star, Blk 291 Yishun Street 22" loading="lazy"
+          src="https://www.google.com/maps?q=291+Yishun+Street+22+Singapore+760291&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="y"></span> Saigon-Star (The Nails and Beauty Spa), Yishun, Singapore</div>
+</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
