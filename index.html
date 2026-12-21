@@ -39,11 +39,11 @@ h3{font-weight:700;letter-spacing:-.03em;line-height:1.1}
 #trail{position:fixed;inset:0;width:100%;height:100%;z-index:45;pointer-events:none}
 /* fine film grain over everything for a printed, premium feel */
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(120% 90% at 50% 40%,transparent 40%,rgba(0,0,0,.75))}
-body::after{content:"";position:fixed;inset:0;z-index:30;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px)}
 .progress{position:fixed;left:0;top:0;z-index:12;width:100%;height:2px;background:linear-gradient(90deg,var(--acc),#d4ffe0);transform-origin:left;transform:scaleX(0)}
 
 /* nav */
-nav{position:fixed;inset:0 0 auto;display:flex;align-items:center;gap:32px;padding:14px clamp(20px,5vw,64px);z-index:10;background:rgba(1,8,3,.78);-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid rgba(0,255,65,.06)}
+nav{position:fixed;inset:0 0 auto;display:flex;align-items:center;gap:32px;padding:14px clamp(20px,5vw,64px);z-index:10;background:#020a05;border-bottom:1px solid rgba(0,255,65,.06)}
 nav .logo{display:flex;align-items:center;gap:12px;font:600 19px/1 'Cinzel',Georgia,serif;letter-spacing:.1em;text-decoration:none;margin-right:auto;white-space:nowrap}
 /* logo: luxury serif; swaps between phrases like the headline */
 nav .logo .lr>span{color:#d4f5dc}
@@ -83,11 +83,11 @@ section h2{font-size:clamp(32px,4.7vw,66px);max-width:18ch;margin-bottom:28px}
 /* hero visual: an example client website in a browser, a phone, and floating notes */
 .mock{position:relative;animation:bob 7s ease-in-out infinite;text-shadow:none}
 .mock::before{content:"";position:absolute;inset:-22px -16px;pointer-events:none;--c:linear-gradient(var(--acc),var(--acc));background:var(--c) left top/26px 2px,var(--c) left top/2px 26px,var(--c) right top/26px 2px,var(--c) right top/2px 26px,var(--c) left bottom/26px 2px,var(--c) left bottom/2px 26px,var(--c) right bottom/26px 2px,var(--c) right bottom/2px 26px;background-repeat:no-repeat;filter:drop-shadow(0 0 6px var(--acc));animation:hud 2.6s ease-in-out infinite}
-@keyframes hud{50%{opacity:.35;inset:-28px -22px}}
+@keyframes hud{50%{opacity:.35;transform:scale(1.025)}}
 @keyframes bob{50%{translate:0 -14px}}
 .mock-win{border-radius:18px;background:#06100a;border:1px solid rgba(0,255,65,.14);overflow:hidden;box-shadow:0 60px 120px -40px rgba(0,0,0,.8),0 0 80px -20px rgba(0,255,65,.18);transform:perspective(1400px) rotateY(-12deg) rotateX(5deg);transition:transform .9s var(--ease);position:relative}
-.mock-win::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 47%,rgba(0,255,65,.12) 49.4%,rgba(234,255,239,.55) 50%,transparent 50.6%);background-size:100% 300%;animation:holo 3.8s linear infinite;mix-blend-mode:screen}
-@keyframes holo{from{background-position:0 100%}to{background-position:0 0}}
+.mock-win::after{content:"";position:absolute;left:0;right:0;top:0;height:24%;pointer-events:none;background:linear-gradient(180deg,transparent,rgba(0,255,65,.08) 70%,rgba(234,255,239,.4) 97%,transparent);transform:translateY(-100%);animation:holo 3.8s linear infinite}
+@keyframes holo{to{transform:translateY(420%)}}
 .mock-bar{display:flex;align-items:center;gap:7px;padding:12px 14px;background:#0a1a10;border-bottom:1px solid var(--line)}
 .mock-bar i{width:10px;height:10px;border-radius:50%;background:#ff5f57}
 .mock-bar i+i{background:#febc2e}
@@ -118,7 +118,7 @@ section h2{font-size:clamp(32px,4.7vw,66px);max-width:18ch;margin-bottom:28px}
 .mp span{height:6px;border-radius:4px;background:rgba(143,191,155,.3)}
 .mp span+span{width:70%}
 .mp em{margin-top:auto;padding:7px;border-radius:99px;background:#25d366;color:#fff;font:700 9px var(--body);font-style:normal;text-align:center}
-.badge{position:absolute;display:flex;align-items:center;gap:10px;padding:11px 15px 11px 11px;border-radius:16px;background:rgba(3,14,7,.9);border:1px solid rgba(0,255,65,.14);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 24px 40px -18px rgba(0,0,0,.7);font:700 12.5px/1.25 var(--body);white-space:nowrap;animation:bob 6s ease-in-out infinite;transition:transform .9s var(--ease)}
+.badge{position:absolute;display:flex;align-items:center;gap:10px;padding:11px 15px 11px 11px;border-radius:16px;background:rgba(3,14,7,.96);border:1px solid rgba(0,255,65,.14);box-shadow:0 24px 40px -18px rgba(0,0,0,.7);font:700 12.5px/1.25 var(--body);white-space:nowrap;animation:bob 6s ease-in-out infinite;transition:transform .9s var(--ease)}
 .badge small{display:block;font-weight:500;font-size:11px;color:var(--muted)}
 .badge .ic{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--bg)}
 .badge .ic svg{width:16px;height:16px}
@@ -276,7 +276,7 @@ details[open] p{animation:drop .5s var(--ease)}
 .band .label{color:var(--bg);opacity:.65;justify-content:center}
 .band h2{margin:0 auto 24px;max-width:17ch}
 .band h2 em{display:inline-block;margin-top:.12em;padding:.06em .28em .1em;background:var(--bg);font-style:normal;transform:rotate(-2.5deg);box-shadow:0 18px 40px -14px rgba(0,0,0,.6);animation:jolt 3.2s var(--ease) infinite}
-.band .shine{font-weight:800;color:var(--acc);-webkit-text-fill-color:var(--acc);background:none;animation:none;filter:drop-shadow(0 0 12px rgba(0,255,65,.8))}
+.band .shine{font-weight:800;text-shadow:0 0 14px rgba(0,255,65,.7)}
 @keyframes jolt{0%,86%,100%{transform:rotate(-2.5deg)}89%{transform:rotate(1.5deg) scale(1.08)}92%{transform:rotate(-3.5deg) scale(.98)}95%{transform:rotate(-2.5deg)}}
 .band .intro{color:rgba(1,8,3,.78);margin:0 auto}
 .band .actions{justify-content:center;margin-top:44px}
@@ -304,22 +304,22 @@ footer .socials{margin:0}
 @keyframes ring{from{transform:scale(1);opacity:.7}to{transform:scale(1.6);opacity:0}}
 
 /* blocks materialise like a terminal printing them: a scan wipes them in with a phosphor flash, top-down when scrolling down, bottom-up when scrolling up */
-.js .fx{opacity:0;translate:0 34px;clip-path:inset(0 0 100% 0);filter:brightness(2.2) saturate(1.5);transition:opacity .45s linear var(--d,0s),translate .9s var(--ease) var(--d,0s),clip-path .95s cubic-bezier(.65,0,.25,1) var(--d,0s),filter 1.2s ease-out var(--d,0s)}
-.js .fx[data-from=top]{translate:0 -34px;clip-path:inset(100% 0 0 0)}
-.js .fx.in{opacity:1;translate:none;clip-path:inset(-50%);filter:none}
-.js .fx.rn,.js :is(h1,h2).fx{translate:none;clip-path:none;filter:none}
-.js .card.fx{transition:opacity .45s linear var(--d,0s),translate .9s var(--ease) var(--d,0s),clip-path .95s cubic-bezier(.65,0,.25,1) var(--d,0s),filter 1.2s ease-out var(--d,0s),transform .6s var(--ease),border-color .4s}
+.js .fx{opacity:0;translate:0 28px;clip-path:inset(0 0 100% 0);transition:opacity .35s linear var(--d,0s),translate .7s var(--ease) var(--d,0s),clip-path .7s cubic-bezier(.65,0,.25,1) var(--d,0s)}
+.js .fx[data-from=top]{translate:0 -28px;clip-path:inset(100% 0 0 0)}
+.js .fx.in{opacity:1;translate:none;clip-path:inset(-50%)}
+.js .fx.rn,.js :is(h1,h2).fx{translate:none;clip-path:none}
+.js .card.fx{transition:opacity .35s linear var(--d,0s),translate .7s var(--ease) var(--d,0s),clip-path .7s cubic-bezier(.65,0,.25,1) var(--d,0s),transform .6s var(--ease),border-color .4s}
 /* Matrix letters: each one falls into its place as a flickering 0 or 1, then locks in with a white flash */
 .cw{white-space:nowrap}
 .ch{display:inline-block;position:relative}
-.js .rn .ch{opacity:0;transform:translateY(var(--fy,-.9em))}
-.js .rn.go .ch{opacity:1;transform:none;transition:transform .55s cubic-bezier(.2,.9,.25,1.2) var(--cd,0s),opacity .15s linear var(--cd,0s)}
+.ch.h{visibility:hidden}
 .ch.sc{visibility:hidden}
-.ch.sc::after{content:attr(data-g);visibility:visible;position:absolute;inset:0;display:grid;place-items:center;font:400 .78em/1 var(--tech);color:#eaffef;-webkit-text-fill-color:#eaffef;-webkit-text-stroke:0;text-shadow:0 0 6px #00ff41,0 0 18px #00ff41}
-.ch.lk{animation:lock .8s ease-out}
-@keyframes lock{from{filter:brightness(3) drop-shadow(0 0 6px #00ff41)}}
+.ch.sc::after{content:attr(data-g);visibility:visible;position:absolute;inset:0;display:grid;place-items:center;font:400 .78em/1 var(--tech);color:#eaffef;-webkit-text-stroke:0;text-shadow:0 0 8px #00ff41}
+.ch.lk{animation:lock .5s ease-out}
+@keyframes lock{from{color:#fff;-webkit-text-stroke-color:#fff;text-shadow:0 0 14px #00ff41}}
+@media (hover:hover) and (pointer:fine){.ch.sc::after{animation:fall .28s cubic-bezier(.2,.9,.3,1.2)}@keyframes fall{from{transform:translateY(var(--fy,-.8em));opacity:0}}}
 /* gold accent words shimmer (a halo would paint over the clipped gradient, so none here) */
-.shine{filter:drop-shadow(0 0 14px rgba(0,255,65,.45));background:linear-gradient(100deg,#00c837 20%,#d4ffe0 38%,#00ff41 50%,#00a32c 70%,#00ff41 85%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;animation:shine 6s linear infinite}
+.shine{color:var(--acc);text-shadow:0 0 16px rgba(0,255,65,.55),0 0 2px rgba(0,255,65,.8)}
 @keyframes shine{to{background-position:-250% 0}}
 /* rotating phrase in the headline: all phrases share one slot, so nothing jumps */
 .rot{display:inline-grid;vertical-align:top;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
@@ -351,7 +351,9 @@ footer .socials{margin:0}
   .icon{width:46px;height:46px}
   .socials{gap:10px}
   .tape{margin:-6px -20px 0;padding:14px 0}
-  .label{font-size:11px;letter-spacing:.18em}
+  .label{font-size:10px;letter-spacing:.1em}
+  .label::before{width:22px}
+  .offer{font-size:11px;letter-spacing:.04em;gap:9px}
   .price-card{padding:28px 22px}
   .b1{right:-4px}.b2{right:-6px}.b3{left:-6px}
   .mock-phone{left:-8px;bottom:-30px}
@@ -544,22 +546,22 @@ document.getElementById('y').textContent=new Date().getFullYear();
       const sr=document.createElement('span'),vis=document.createElement('span');sr.className='sr';sr.textContent=c.textContent;vis.setAttribute('aria-hidden','true');
       c.textContent.split(/(\s+)/).forEach(wd=>{if(!wd)return;if(/^\s+$/.test(wd)){vis.append(wd);return}
         const cw=document.createElement('span');cw.className='cw';
-        for(const ch of wd){const x=document.createElement('span');x.className='ch';x.textContent=ch;cw.append(x);out.push(x)}
+        for(const ch of wd){const x=document.createElement('span');x.className=calm?'ch':'ch h';x.textContent=ch;cw.append(x);out.push(x)}
         vis.append(cw)});
       c.replaceWith(sr,vis)});
     walk(el);el.classList.add('rn');return out})());
   const live=new Set();let pumping=false;
-  const pump=now=>{live.forEach(x=>{
+  const pump=now=>{live.forEach(x=>{ // hidden -> flickering 0/1 -> real letter with a flash
       if(now<x._a)return;
-      if(now<x._b){if(now-x._f>60){x._f=now;x.dataset.g=Math.random()<.5?'0':'1'}return}
-      x.classList.remove('sc');x.classList.add('lk');live.delete(x)});
+      if(now<x._b){if(x._f===0){x.classList.remove('h');x.classList.add('sc')}if(now-x._f>50){x._f=now;x.dataset.g=Math.random()<.5?'0':'1'}return}
+      x.classList.remove('h','sc');x.classList.add('lk');live.delete(x)});
     if((pumping=live.size>0))requestAnimationFrame(pump)};
   const rain=(el,from)=>{if(!el)return;const cs=letters(el);if(calm)return;
-    el.classList.remove('go');el.style.setProperty('--fy',from==='top'?'.9em':'-.9em');void el.offsetWidth;
-    const now=performance.now(),step=Math.min(30,800/cs.length);
-    cs.forEach((x,i)=>{const d=i*step+Math.random()*170;x.style.setProperty('--cd',d+'ms');x.classList.remove('lk');x.classList.add('sc');x.dataset.g=Math.random()<.5?'0':'1';x._a=now+d;x._b=now+d+260+Math.random()*340;x._f=0;live.add(x)});
-    el.classList.add('go');if(!pumping){pumping=true;requestAnimationFrame(pump)}};
-  const unrain=el=>{el.classList.remove('go');(el._ch||[]).forEach(x=>{x.classList.remove('lk','sc');live.delete(x)})};
+    el.style.setProperty('--fy',from==='top'?'.8em':'-.8em');
+    const now=performance.now(),step=Math.min(14,300/cs.length);
+    cs.forEach((x,i)=>{x.classList.remove('lk','sc');x.classList.add('h');x._a=now+i*step+Math.random()*70;x._b=x._a+80+Math.random()*120;x._f=0;live.add(x)});
+    if(!pumping){pumping=true;requestAnimationFrame(pump)}};
+  const unrain=el=>(el._ch||[]).forEach(x=>{x.classList.remove('lk','sc');if(!calm)x.classList.add('h');live.delete(x)});
   const RN='h1,h2,.card h3,.label';
   $$('h2').forEach(h=>h.setAttribute('aria-label',h.textContent.replace(/\s+/g,' ').trim()));
   $$('h1 em:not(.rot),h2 em').forEach(e=>e.classList.add('shine'));
@@ -586,7 +588,7 @@ document.getElementById('y').textContent=new Date().getFullYear();
 
   // rotating phrase in the headline
   const rot=$$('.hero .rot>span');let ri=0;
-  if(!calm)setInterval(()=>{const a=rot[ri];ri=(ri+1)%rot.length;const b=rot[ri];a.classList.replace('on','out');b.classList.remove('out');b.classList.add('on');rain(b);setTimeout(()=>a.classList.remove('out'),900)},2600);
+  if(!calm)setInterval(()=>{const a=rot[ri];ri=(ri+1)%rot.length;const b=rot[ri];a.classList.replace('on','out');b.classList.remove('out');b.classList.add('on');rain(b);setTimeout(()=>a.classList.remove('out'),900)},3000);
 
   const lr=$$('.lr>span');let li=0;
   const lnext=()=>{const a=lr[li];li=(li+1)%lr.length;const b=lr[li];a.classList.replace('on','out');b.classList.remove('out');b.classList.add('on');rain(b);setTimeout(()=>a.classList.remove('out'),900);setTimeout(lnext,li?2200:4500)};
@@ -680,8 +682,8 @@ document.getElementById('y').textContent=new Date().getFullYear();
 
 
   // cursor: a white-hot comet with a green glow, 0s and 1s dripping off it like the background rain,
-  // and a targeting ring that springs after the pointer and locks onto anything clickable. On phones the code drips from your finger.
-  if(!calm){
+  // and a targeting ring that springs after the pointer and locks onto anything clickable. 
+  if(fine&&!calm){
     const tc=document.getElementById('trail'),t=tc.getContext('2d'),pts=[],drops=[],waves=[],LIFE=360,MF='"Martian Mono",monospace';
     let W,H,mx=0,my=0,rx=0,ry=0,vx=0,vy=0,rr=15,lock=0,seen=false,act=0,run=false;
     const fit=()=>{const d=Math.min(devicePixelRatio,2);W=innerWidth;H=innerHeight;tc.width=W*d;tc.height=H*d;t.setTransform(d,0,0,d,0,0)};
@@ -698,7 +700,6 @@ document.getElementById('y').textContent=new Date().getFullYear();
       addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;waves.push({x:e.clientX,y:e.clientY,b:performance.now()});drip(e.clientX,e.clientY,22,5);wake()});
       document.documentElement.addEventListener('mouseleave',()=>{seen=false;pts.length=0;wake()});
     }
-    addEventListener('touchmove',e=>{const p=e.touches[0];if(p){drip(p.clientX,p.clientY,2,1.4);wake()}},{passive:true});
     const ribbon=(now,wd)=>{ // one closed shape around the path, widest at the pointer, so the tail tapers to nothing
       const L=[],R=[];
       for(let i=0;i<pts.length;i++){
@@ -764,7 +765,7 @@ addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=e.clientX;my=e
 document.documentElement.addEventListener('mouseleave',()=>{mx=my=-1e4});
 const speed=()=>.45+Math.random()*.65; // rows per frame
 function size(){
-  const d=Math.min(devicePixelRatio,2);w=c.clientWidth;h=c.clientHeight;c.width=w*d;c.height=h*d;g.setTransform(d,0,0,d,0,0);
+  const d=c.clientWidth<700?1:Math.min(devicePixelRatio,1.5);w=c.clientWidth;h=c.clientHeight;c.width=w*d;c.height=h*d;g.setTransform(d,0,0,d,0,0);
   fs=w<700?14:16;g.font=fs+'px "Martian Mono",ui-monospace,monospace';g.textBaseline='top';g.textAlign='center';
   cols=Array.from({length:Math.ceil(w/fs)},(_,i)=>cols[i]||{y:Math.random()*h/fs*2-h/fs,v:speed(),ch:pick()});
   g.fillStyle='#010603';g.fillRect(0,0,w,h);
@@ -773,7 +774,8 @@ function size(){
 // canvas is 100lvh tall, so a phone's address bar showing/hiding doesn't reset the rain
 addEventListener('resize',()=>{if(c.clientWidth!==w||c.clientHeight!==h)size()});
 function frame(t){
-  const dt=last?Math.min((t-last)/16.7,3):1;last=t; // same speed at 60Hz and 120Hz screens
+  if(w<700&&t-last<30){requestAnimationFrame(frame);return} // phones: half the frames, same speed
+  const dt=last?Math.min((t-last)/16.7,4):1;last=t; // same speed at 60Hz and 120Hz screens
   const dy=Math.abs(scrollY-py);py=scrollY;boost=boost*.9+Math.min(dy,150)*.025;
   // the whole rain leans away from the cursor (or sways slowly on its own on phones) and eases back
   const has=mx>-1e3;
