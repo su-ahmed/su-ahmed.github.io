@@ -21,7 +21,7 @@
   },
   "scripts": {
     "start": "expo start --max-workers 2",
-    "test": "node --test src/feed.test.mjs",
+    "test": "node --test \"src/*.test.mjs\"",
     "typecheck": "tsc",
     "tunnel": "expo start --tunnel ngrok --max-workers 2"
   },

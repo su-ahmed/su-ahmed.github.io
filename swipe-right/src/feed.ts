@@ -8,7 +8,8 @@ type FeedState = {
   empty: boolean;
 };
 
-export const PAGE = 50;
+// Entries are only an id and a date. Smaller pages make skipping reviewed photos slow.
+export const PAGE = 200;
 const LOW = 10;
 
 /** Keeps a short queue of unreviewed photos topped up, one small page at a time. */

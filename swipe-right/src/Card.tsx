@@ -14,7 +14,7 @@ import { scheduleOnRN } from 'react-native-worklets';
 import type { Photo } from './feed';
 import { Button, colors } from './ui';
 
-export type CardHandle = { fling: (toDelete: boolean) => void };
+export type CardHandle = { fling: (toDelete: boolean) => void; isFlung: () => boolean };
 
 type Props = {
   photo: Photo;
@@ -37,7 +37,7 @@ export function Card({ photo, isTop, onSwiped, ref }: Props) {
       scheduleOnRN(onSwiped, photo, toDelete);
     });
   }
-  useImperativeHandle(ref, () => ({ fling }));
+  useImperativeHandle(ref, () => ({ fling, isFlung: () => flung.current }));
 
   const pan = usePanGesture({
     enabled: isTop,

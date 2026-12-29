@@ -4,7 +4,7 @@ import test from 'node:test';
 import { createFeed, PAGE } from './feed.ts';
 
 const library = (n) => Array.from({ length: n }, (_, i) => ({ id: `p${i}`, creationTime: i }));
-const settle = () => new Promise((resolve) => setTimeout(resolve, 5));
+const settle = () => new Promise((resolve) => setImmediate(resolve));
 
 /** Swipes through the whole feed and returns the ids in the order they were shown. */
 async function swipeAll(feed, reviewed, onSwipe = () => {}) {
@@ -34,14 +34,14 @@ for (const random of [false, true]) {
   const order = random ? 'random' : 'in order';
 
   test(`${order}: shows every photo once, in small pages`, async () => {
-    const { lib, feed, reviewed } = setup(library(123), random);
+    const { lib, feed, reviewed } = setup(library(PAGE * 2 + 23), random);
     const shown = await swipeAll(feed, reviewed);
-    assert.equal(shown.length, 123);
-    assert.equal(new Set(shown).size, 123);
+    assert.equal(shown.length, PAGE * 2 + 23);
+    assert.equal(new Set(shown).size, shown.length);
     assert.equal(lib.biggest, PAGE);
     assert.equal(feed.getState().status, 'done');
     assert.equal(feed.getState().empty, false);
-    const sorted = library(123).map((p) => p.id);
+    const sorted = library(shown.length).map((p) => p.id);
     if (random) assert.notDeepEqual(shown, sorted);
     else assert.deepEqual(shown, sorted);
   });
@@ -49,18 +49,18 @@ for (const random of [false, true]) {
   test(`${order}: skips photos reviewed earlier`, async () => {
     const reviewed = new Set(library(PAGE * 3).map((p) => p.id));
     const { feed } = setup(library(PAGE * 3 + 2), random, reviewed);
-    assert.deepEqual((await swipeAll(feed, reviewed)).sort(), ['p150', 'p151']);
+    assert.deepEqual((await swipeAll(feed, reviewed)).sort(), [`p${PAGE * 3}`, `p${PAGE * 3 + 1}`]);
   });
 
   test(`${order}: misses nothing when photos are deleted part-way`, async () => {
-    const { lib, feed, reviewed } = setup(library(200), random);
+    const { lib, feed, reviewed } = setup(library(PAGE * 3), random);
     const shown = await swipeAll(feed, reviewed, (_, count) => {
       if (count !== 60) return;
       const gone = [...reviewed];
       lib.photos = lib.photos.filter((p) => !reviewed.has(p.id));
       feed.rescan(gone);
     });
-    assert.equal(new Set(shown).size, 200);
+    assert.equal(new Set(shown).size, PAGE * 3);
   });
 
   test(`${order}: tells an empty library from a finished one`, async () => {

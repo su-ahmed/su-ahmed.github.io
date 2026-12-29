@@ -48,7 +48,8 @@ export function SwipeScreen() {
 
   function undo() {
     const photo = history.at(-1);
-    if (!photo) return;
+    // A card still flying off isn't in the history yet, so Undo would take back the wrong swipe.
+    if (!photo || topCard.current?.isFlung()) return;
     reviewed.delete(photo.id);
     forgetDecisions([photo.id]);
     setPending((ids) => ids.filter((id) => id !== photo.id));
@@ -66,7 +67,8 @@ export function SwipeScreen() {
     const gone = new Set(pending.filter((id) => !kept.has(id)));
     if (!gone.size) return;
     forgetDecisions([...gone]);
-    setPending(remaining);
+    // Not `remaining`: more photos may have been swiped while iOS was deleting.
+    setPending((ids) => ids.filter((id) => !gone.has(id)));
     setHistory((photos) => photos.filter((p) => !gone.has(p.id)));
   }
 
