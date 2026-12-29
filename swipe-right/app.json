@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Swipe Right",
+    "slug": "swipe-right",
+    "version": "1.0.0",
+    "platforms": [
+      "ios"
+    ],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0B0D",
+    "plugins": [
+      "expo-image",
+      "expo-sqlite"
+    ]
+  }
+}
