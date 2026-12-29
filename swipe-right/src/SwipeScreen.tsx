@@ -1,7 +1,7 @@
 import { addListener } from 'expo-media-library';
 import { type ReactNode, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { ActionSheetIOS, ActivityIndicator, Modal, StyleSheet, Text, View } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Card, type CardHandle } from './Card';
 import { forgetDecisions, loadDecisions, saveDecision } from './decisions';
@@ -21,6 +21,7 @@ export function SwipeScreen() {
   const [history, setHistory] = useState<Photo[]>([]);
   const [order, setOrder] = useState<Order>('newest');
   const [sheet, setSheet] = useState<'review' | 'months'>();
+  const { top, bottom } = useSafeAreaInsets();
   const topCard = useRef<CardHandle>(null);
 
   const feed = useMemo(
@@ -91,13 +92,8 @@ export function SwipeScreen() {
 
   const inMonth = typeof order === 'object';
   return (
-    <SafeAreaView style={styles.screen}>
-      <View style={styles.row}>
-        <Button title={`${orderLabel(order)} ▾`} onPress={chooseOrder} />
-        <Button title={`Review (${pending.length})`} onPress={() => setSheet('review')} />
-      </View>
-
-      <View style={styles.cards}>
+    <View style={styles.screen}>
+      <View style={StyleSheet.absoluteFill}>
         {!queue.length &&
           (status === 'loading' ? (
             <ActivityIndicator color={colors.text} style={{ flex: 1 }} />
@@ -139,21 +135,36 @@ export function SwipeScreen() {
           .reverse()}
       </View>
 
-      <View style={styles.row}>
+      <View pointerEvents="box-none" style={[styles.row, { top }]}>
+        <Button title={orderLabel(order)} symbol="arrow.up.arrow.down" onPress={chooseOrder} />
+        <Button
+          title={`Review (${pending.length})`}
+          symbol="square.grid.2x2"
+          onPress={() => setSheet('review')}
+        />
+      </View>
+
+      <View pointerEvents="box-none" style={[styles.row, { bottom: Math.max(bottom, 16) }]}>
         <Button
           grow
           title="Delete"
+          symbol="trash"
           color={colors.delete}
-          tint={colors.deleteTint}
           disabled={!queue.length}
           onPress={() => topCard.current?.fling(true)}
         />
-        <Button title="Undo" disabled={!history.length} onPress={undo} />
+        <Button
+          round
+          title="Undo"
+          symbol="arrow.uturn.backward"
+          disabled={!history.length}
+          onPress={undo}
+        />
         <Button
           grow
           title="Keep"
+          symbol="checkmark"
           color={colors.keep}
-          tint={colors.keepTint}
           disabled={!queue.length}
           onPress={() => topCard.current?.fling(false)}
         />
@@ -170,7 +181,7 @@ export function SwipeScreen() {
           }}
         />
       </Sheet>
-    </SafeAreaView>
+    </View>
   );
 }
 
@@ -184,11 +195,11 @@ function Sheet({ title, visible, onClose, children }: SheetProps) {
       visible={visible}
       onRequestClose={onClose}>
       <View style={styles.sheet}>
-        <View style={[styles.row, { padding: 16 }]}>
+        <View style={styles.sheetHeader}>
+          <Button round title="Close" symbol="xmark" onPress={onClose} />
           <Text accessibilityRole="header" style={styles.sheetTitle}>
             {title}
           </Text>
-          <Button title="Close" onPress={onClose} />
         </View>
         {children}
       </View>
@@ -197,9 +208,24 @@ function Sheet({ title, visible, onClose, children }: SheetProps) {
 }
 
 const styles = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: colors.background, paddingHorizontal: 12, gap: 12 },
-  row: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 10 },
-  cards: { flex: 1 },
-  sheet: { flex: 1, backgroundColor: colors.background },
-  sheetTitle: { color: colors.text, fontSize: 24, fontWeight: '700' },
+  screen: { flex: 1, backgroundColor: colors.background },
+  row: {
+    position: 'absolute',
+    left: 16,
+    right: 16,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    gap: 10,
+  },
+  sheet: { flex: 1, backgroundColor: colors.sheet },
+  sheetHeader: { flexDirection: 'row', alignItems: 'center', padding: 16 },
+  // The right margin matches the close button, which keeps the title centred.
+  sheetTitle: {
+    flex: 1,
+    marginRight: 50,
+    color: colors.text,
+    fontSize: 17,
+    fontWeight: '600',
+    textAlign: 'center',
+  },
 });

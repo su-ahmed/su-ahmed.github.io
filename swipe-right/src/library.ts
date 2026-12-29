@@ -17,7 +17,7 @@ const monthStart = (time: number, plus = 0) => {
 
 export const orderLabel = (order: Order) =>
   typeof order === 'object'
-    ? new Date(order.month).toLocaleDateString(undefined, { month: 'long', year: 'numeric' })
+    ? new Date(order.month).toLocaleDateString(undefined, { month: 'short', year: 'numeric' })
     : { newest: 'Newest first', oldest: 'Oldest first', random: 'Random' }[order];
 
 export const pageFetcher =

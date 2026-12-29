@@ -1,21 +1,31 @@
+import { GlassView, isGlassEffectAPIAvailable } from 'expo-glass-effect';
+import { Image } from 'expo-image';
 import type { ReactNode } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
+// Apple's system colours in dark mode.
 export const colors = {
-  background: '#0B0B0D',
-  card: '#17171A',
-  button: '#26262B',
-  text: '#F5F5F7',
-  muted: '#A1A1A8',
+  background: '#000000',
+  sheet: '#1C1C1E',
+  cell: '#2C2C2E',
+  separator: 'rgba(84, 84, 88, 0.65)',
+  text: '#FFFFFF',
+  muted: 'rgba(235, 235, 245, 0.6)',
+  blue: '#0A84FF',
   keep: '#30D158',
-  keepTint: '#12351D',
-  delete: '#FF6961',
-  deleteTint: '#421A19',
+  delete: '#FF453A',
 };
+
+// Liquid Glass needs iOS 26. Older iPhones get solid buttons.
+const hasGlass = isGlassEffectAPIAvailable();
 
 type ButtonProps = {
   title: string;
   onPress: () => void;
+  /** An SF Symbol name, from Apple's own icon set. */
+  symbol?: string;
+  /** Shows only the symbol; VoiceOver still reads the title. */
+  round?: boolean;
   color?: string;
   tint?: string;
   disabled?: boolean;
@@ -25,25 +35,42 @@ type ButtonProps = {
 export function Button({
   title,
   onPress,
+  symbol,
+  round,
   color = colors.text,
-  tint = colors.button,
+  tint,
   disabled,
   grow,
 }: ButtonProps) {
   return (
-    <Pressable
-      accessibilityRole="button"
-      disabled={disabled}
-      onPress={onPress}
-      style={({ pressed }) => [
+    <GlassView
+      isInteractive
+      colorScheme="dark"
+      tintColor={tint}
+      style={[
         styles.button,
-        { backgroundColor: tint, opacity: disabled ? 0.35 : pressed ? 0.6 : 1 },
+        round && { width: 50 },
         grow && { flex: 1 },
+        !hasGlass && { backgroundColor: tint ?? colors.cell },
       ]}>
-      <Text style={[styles.buttonText, { color }]} maxFontSizeMultiplier={1.4} numberOfLines={1}>
-        {title}
-      </Text>
-    </Pressable>
+      <Pressable
+        accessibilityLabel={title}
+        accessibilityRole="button"
+        disabled={disabled}
+        onPress={onPress}
+        style={({ pressed }) => [
+          styles.press,
+          !round && { paddingHorizontal: 18 },
+          { opacity: disabled ? 0.35 : pressed && !hasGlass ? 0.6 : 1 },
+        ]}>
+        {symbol && <Image source={`sf:${symbol}`} tintColor={color} style={styles.symbol} />}
+        {!round && (
+          <Text style={[styles.buttonText, { color }]} maxFontSizeMultiplier={1.4} numberOfLines={1}>
+            {title}
+          </Text>
+        )}
+      </Pressable>
+    </GlassView>
   );
 }
 
@@ -60,15 +87,17 @@ export function Message({ title, body, children }: { title: string; body: string
 }
 
 const styles = StyleSheet.create({
-  button: {
-    minHeight: 50,
-    paddingHorizontal: 20,
-    borderRadius: 25,
+  button: { height: 50, borderRadius: 25, flexShrink: 1 },
+  press: {
+    flex: 1,
+    flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
+    gap: 8,
   },
-  buttonText: { fontSize: 17, fontWeight: '600' },
+  symbol: { width: 21, height: 21 },
+  buttonText: { flexShrink: 1, fontSize: 17, fontWeight: '600' },
   message: { flex: 1, justifyContent: 'center', padding: 28, gap: 16 },
-  title: { color: colors.text, fontSize: 28, fontWeight: '700' },
-  body: { color: colors.muted, fontSize: 17, lineHeight: 25 },
+  title: { color: colors.text, fontSize: 34, fontWeight: '700' },
+  body: { color: colors.muted, fontSize: 17, lineHeight: 24 },
 });

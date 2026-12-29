@@ -63,8 +63,7 @@ function PhotoAccess({ children }: { children: ReactNode }) {
           }>
           <Button
             title="Allow photo access"
-            color={colors.keep}
-            tint={colors.keepTint}
+            tint={colors.blue}
             onPress={() => void request()}
           />
         </Message>

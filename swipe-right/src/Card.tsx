@@ -9,6 +9,7 @@ import Animated, {
   withSpring,
   withTiming,
 } from 'react-native-reanimated';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { scheduleOnRN } from 'react-native-worklets';
 
 import type { Photo } from './feed';
@@ -25,6 +26,7 @@ type Props = {
 
 export function Card({ photo, isTop, onSwiped, ref }: Props) {
   const { width } = useWindowDimensions();
+  const labelTop = { top: useSafeAreaInsets().top + 80 };
   const x = useSharedValue(0);
   const y = useSharedValue(0);
   const flung = useRef(false);
@@ -78,11 +80,11 @@ export function Card({ photo, isTop, onSwiped, ref }: Props) {
         pointerEvents={isTop ? 'auto' : 'none'}
         style={[styles.card, cardStyle]}>
         <CardPhoto photo={photo} />
-        <Animated.View pointerEvents="none" style={[styles.label, styles.keep, keepStyle]}>
-          <Text style={[styles.labelText, { color: colors.keep }]}>KEEP</Text>
+        <Animated.View pointerEvents="none" style={[styles.label, styles.keep, labelTop, keepStyle]}>
+          <Text style={styles.labelText}>KEEP</Text>
         </Animated.View>
-        <Animated.View pointerEvents="none" style={[styles.label, styles.delete, deleteStyle]}>
-          <Text style={[styles.labelText, { color: colors.delete }]}>DELETE</Text>
+        <Animated.View pointerEvents="none" style={[styles.label, styles.delete, labelTop, deleteStyle]}>
+          <Text style={styles.labelText}>DELETE</Text>
         </Animated.View>
       </Animated.View>
     </GestureDetector>
@@ -106,6 +108,11 @@ function CardPhoto({ photo }: { photo: Photo }) {
 
   return (
     <>
+      {/* A tiny copy, blown up and blurred, gives the glass buttons something to bend. */}
+      <View style={styles.backdrop}>
+        <Image blurRadius={6} cachePolicy="none" source={photo.id} style={{ flex: 1 }} />
+      </View>
+      <View style={styles.dim} />
       <Image
         key={attempt}
         accessible
@@ -158,10 +165,20 @@ function CardPhoto({ photo }: { photo: Photo }) {
 const styles = StyleSheet.create({
   card: {
     ...StyleSheet.absoluteFill,
-    backgroundColor: colors.card,
-    borderRadius: 20,
+    backgroundColor: colors.sheet,
+    borderRadius: 48,
+    borderCurve: 'continuous',
     overflow: 'hidden',
   },
+  backdrop: {
+    position: 'absolute',
+    top: '45%',
+    left: '45%',
+    width: '10%',
+    height: '10%',
+    transform: [{ scale: 12 }],
+  },
+  dim: { ...StyleSheet.absoluteFill, backgroundColor: 'rgba(0, 0, 0, 0.35)' },
   status: {
     ...StyleSheet.absoluteFill,
     alignItems: 'center',
@@ -169,17 +186,14 @@ const styles = StyleSheet.create({
     gap: 16,
     padding: 32,
   },
-  statusText: { color: colors.muted, fontSize: 16, lineHeight: 23, textAlign: 'center' },
+  statusText: { color: colors.text, fontSize: 17, lineHeight: 24, textAlign: 'center' },
   label: {
     position: 'absolute',
-    top: 28,
-    borderWidth: 4,
-    borderRadius: 12,
-    paddingHorizontal: 14,
-    paddingVertical: 6,
-    backgroundColor: 'rgba(0, 0, 0, 0.55)',
+    borderRadius: 30,
+    paddingHorizontal: 22,
+    paddingVertical: 10,
   },
-  labelText: { fontSize: 32, fontWeight: '800' },
-  keep: { left: 24, borderColor: colors.keep, transform: [{ rotate: '-10deg' }] },
-  delete: { right: 24, borderColor: colors.delete, transform: [{ rotate: '10deg' }] },
+  labelText: { color: colors.text, fontSize: 28, fontWeight: '800' },
+  keep: { left: 24, backgroundColor: '#1F8A3B' },
+  delete: { right: 24, backgroundColor: '#D70015' },
 });

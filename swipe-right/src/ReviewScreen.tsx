@@ -56,7 +56,7 @@ export function ReviewScreen({ pending, onRescue, onDeleted }: Props) {
         numColumns={3}
         keyExtractor={(id) => id}
         columnWrapperStyle={{ gap: 2 }}
-        contentContainerStyle={{ gap: 2 }}
+        contentContainerStyle={{ gap: 2, paddingBottom: bottom + 90 }}
         renderItem={({ item, index }) => (
           <Pressable
             accessibilityRole="button"
@@ -69,11 +69,11 @@ export function ReviewScreen({ pending, onRescue, onDeleted }: Props) {
           </Pressable>
         )}
       />
-      <View style={{ padding: 16, paddingBottom: Math.max(bottom, 16) }}>
+      <View style={[styles.deleteAll, { bottom: Math.max(bottom, 16) }]}>
         <Button
           title={deleting ? 'Deleting…' : `Delete all (${pending.length})`}
-          color={colors.delete}
-          tint={colors.deleteTint}
+          symbol="trash"
+          tint={colors.delete}
           disabled={deleting}
           onPress={deleteAll}
         />
@@ -85,5 +85,6 @@ export function ReviewScreen({ pending, onRescue, onDeleted }: Props) {
 const styles = StyleSheet.create({
   hint: { color: colors.muted, fontSize: 15, textAlign: 'center', paddingBottom: 12 },
   // A third of the row, so a last row with one or two photos doesn't stretch.
-  cell: { width: '33%', aspectRatio: 1, backgroundColor: colors.card },
+  cell: { width: '33%', aspectRatio: 1, backgroundColor: colors.cell },
+  deleteAll: { position: 'absolute', left: 24, right: 24 },
 });

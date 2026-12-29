@@ -65,6 +65,7 @@ Try these in order:
 
 ## Good to know
 
+- The Liquid Glass look needs **iOS 26 or newer**. Older iPhones get the same layout with solid buttons.
 - Deleted photos stay in **Recently Deleted** for up to 30 days. Storage is freed only when you empty it in the Photos app.
 - With iCloud Photos on, deleting a photo removes it from all your Apple devices.
 - Your progress is saved on the iPhone, inside Expo Go. Deleting Expo Go, or starting the app from a different computer, starts you from zero. Your photos are not affected.
